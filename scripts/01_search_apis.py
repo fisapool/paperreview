@@ -205,7 +205,7 @@ class APISearcher:
         
         url = f"https://api.unpaywall.org/v2/{doi}"
         params = {
-            'email': 'bentong.ginger.rag@example.com'  # Required by Unpaywall
+            'email': 'bookmyrumah@gmail.com'  # Required by Unpaywall
         }
         
         try:
@@ -313,9 +313,10 @@ class APISearcher:
         for keyword in self.keywords['english_core']:
             queries.append(f'"{keyword}"')
         
-        # Malay core keywords
-        for keyword in self.keywords['malay_core']:
-            queries.append(f'"{keyword}"')
+        # Additional English keywords for Malaysian focus
+        for keyword in self.keywords['english_core']:
+            if 'Malaysia' in keyword or 'MARDI' in keyword:
+                queries.append(f'"{keyword}"')
         
         # Combined queries
         for keyword in self.keywords['english_core'][:3]:  # Top 3 English keywords

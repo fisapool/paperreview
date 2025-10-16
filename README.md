@@ -37,6 +37,8 @@ paperreview/
 │   ├── 04_chunk_text.py       # Text chunking with overlap
 │   ├── 06_ingest_chromadb.py  # Embed & ingest to ChromaDB
 │   ├── 07_fine_tune_llama2.py # LLaMA 2 QLoRA fine-tuning
+│   ├── 08_selenium_scraper.py # Selenium web scraping for Malaysian sources
+│   ├── 09_selenium_downloader.py # Selenium-based PDF downloader
 │   └── utils/
 │       ├── metadata_schema.py
 │       └── quality_scorer.py
@@ -98,6 +100,12 @@ python scripts/06_ingest_chromadb.py
 
 # 6. Fine-tune LLaMA 2 with QLoRA (optional)
 python scripts/07_fine_tune_llama2.py
+
+# 7. Selenium-based scraping (alternative approach)
+python scripts/08_selenium_scraper.py
+
+# 8. Selenium-based PDF downloader (for complex sources)
+python scripts/09_selenium_downloader.py
 ```
 
 ### Individual Scripts
@@ -155,6 +163,24 @@ python scripts/06_ingest_chromadb.py
 ```
 
 **Output**: ChromaDB collections with embeddings
+
+#### 7. Selenium Web Scraper (`08_selenium_scraper.py`)
+Scrapes Malaysian academic websites (MARDI, MyJurnal, university repositories) using Selenium for dynamic content.
+
+```bash
+python scripts/08_selenium_scraper.py
+```
+
+**Output**: Scraped documents in `sources/html_pages/scraped_documents.json`
+
+#### 8. Selenium PDF Downloader (`09_selenium_downloader.py`)
+Downloads PDFs from sources that require JavaScript or have complex access patterns.
+
+```bash
+python scripts/09_selenium_downloader.py
+```
+
+**Output**: PDFs in `sources/raw_pdfs/` with Selenium-based extraction
 
 ## Configuration
 

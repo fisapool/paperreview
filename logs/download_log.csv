@@ -1,0 +1,6 @@
+url,date,status,filename,file_size,error_message
+https://example.com/paper1,2025-10-16T23:07:04.434548,error,,0,"HTTPSConnectionPool(host='example.com', port=443): Read timed out. (read timeout=30)"
+https://example.com/paper2,2025-10-16T23:07:23.865902,error,,0,404 Client Error: Not Found for url: https://example.com/paper2
+https://mardi.gov.my/technical/bentong-ginger,2025-10-16T23:07:24.915094,error,,0,"HTTPSConnectionPool(host='mardi.gov.my', port=443): Max retries exceeded with url: /pdf/bentong-ginger.pdf (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x00000156F4BCC750>: Failed to resolve 'mardi.gov.my' ([Errno 11001] getaddrinfo failed)""))"
+https://example.com/paper4,2025-10-16T23:07:56.884791,error,,0,"HTTPSConnectionPool(host='example.com', port=443): Read timed out. (read timeout=30)"
+https://example.com/paper5,2025-10-16T23:08:28.546924,error,,0,"HTTPSConnectionPool(host='example.com', port=443): Read timed out. (read timeout=30)"
