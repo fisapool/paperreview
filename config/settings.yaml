@@ -1,0 +1,107 @@
+# Configuration settings for Bentong Ginger RAG Corpus
+
+# API Keys (set these in environment variables or .env file)
+api_keys:
+  huggingface: "${HUGGINGFACE_TOKEN}"  # For LLaMA 2 model access
+  wandb: "${WANDB_API_KEY}"  # Optional for experiment tracking
+
+# Text processing parameters
+text_processing:
+  chunk_size_tokens: 800
+  chunk_overlap_tokens: 160  # 20% overlap
+  min_chunk_size: 100
+  max_chunk_size: 1200
+  
+  # Language detection
+  language_detection:
+    confidence_threshold: 0.8
+    fallback_language: "en"
+  
+  # OCR settings
+  ocr:
+    tesseract_path: ""  # Auto-detect if empty
+    languages: ["eng", "msa"]  # English and Malay
+    confidence_threshold: 60
+
+# Embedding models
+embeddings:
+  llama2:
+    model: "meta-llama/Llama-2-13b-hf"
+    dimensions: 4096  # LLaMA 2 hidden size
+    batch_size: 4  # Smaller batch size for 13B model
+    quantization: "4bit"  # 4-bit quantization
+    compute_dtype: "float16"
+  
+  sentence_transformers:
+    model: "all-MiniLM-L6-v2"
+    dimensions: 384
+    batch_size: 100
+
+# ChromaDB settings
+chromadb:
+  persist_directory: "./chromadb_store"
+  collections:
+    llama2: "bentong_llama2"
+    sentence_transformers: "bentong_sentrans"
+  
+  # Collection metadata
+  metadata:
+    model_name: "meta-llama/Llama-2-13b-hf"
+    chunk_size: 800
+    overlap: 160
+    total_documents: 0
+    last_updated: ""
+
+# Quality scoring criteria
+quality_scoring:
+  criteria:
+    primary_experimental_malaysian: 3
+    malaysian_review_technical: 2
+    non_malaysian_peer_reviewed: 1
+    marginally_relevant: 0
+    irrelevant: -1
+  
+  # Minimum quality score for inclusion
+  min_score: 0
+
+# Download settings
+download:
+  rate_limit_seconds: 1.0
+  max_retries: 3
+  timeout_seconds: 30
+  user_agent: "BentongGingerRAG/1.0 (Academic Research)"
+  
+  # File naming convention
+  filename_template: "{year}_{first_author}_{short_title}_{source}.pdf"
+  max_filename_length: 200
+
+# Language settings (English only)
+language:
+  primary_language: "en"
+  supported_languages: ["en"]
+  language_detection: true
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/corpus_builder.log"
+  
+  # Download log CSV columns
+  download_log_columns:
+    - "url"
+    - "date"
+    - "status"
+    - "filename"
+    - "file_size"
+    - "error_message"
+
+# Monitoring and alerts
+monitoring:
+  google_scholar_alerts:
+    - "Bentong ginger"
+    - "halia Bentong"
+    - "gamma irradiation Zingiber officinale Malaysia"
+  
+  check_frequency_days: 30
+  max_new_documents: 50

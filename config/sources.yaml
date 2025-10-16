@@ -1,0 +1,84 @@
+# Target repositories and sources for Malaysian research
+# Priority order for source discovery
+
+malaysian_priority:
+  institutions:
+    - name: "MARDI"
+      url: "https://www.mardi.gov.my"
+      search_patterns:
+        - "site:mardi.gov.my"
+        - "site:mardi.gov.my \"halia\""
+        - "site:mardi.gov.my \"Bentong\""
+      types: ["technical_reports", "research_papers", "extension_notes"]
+    
+    - name: "MyJurnal"
+      url: "https://myjurnal.my"
+      search_patterns:
+        - "site:myjurnal.my"
+        - "site:myjurnal.my \"Zingiber\""
+        - "site:myjurnal.my \"halia\""
+      types: ["journal_articles", "conference_papers"]
+    
+    - name: "Universiti Putra Malaysia (UPM)"
+      url: "https://www.upm.edu.my"
+      search_patterns:
+        - "site:upm.edu.my \"ginger\""
+        - "site:upm.edu.my \"halia\""
+        - "site:upm.edu.my \"Bentong\""
+      types: ["theses", "dissertations", "research_papers"]
+    
+    - name: "University of Malaya (UM)"
+      url: "https://www.um.edu.my"
+      search_patterns:
+        - "site:um.edu.my \"ginger\""
+        - "site:um.edu.my \"halia\""
+      types: ["theses", "research_papers"]
+    
+    - name: "UKM"
+      url: "https://www.ukm.my"
+      search_patterns:
+        - "site:ukm.my \"halia\""
+        - "site:ukm.my \"mutation\""
+      types: ["theses", "research_papers"]
+    
+    - name: "USM"
+      url: "https://www.usm.my"
+      search_patterns:
+        - "site:usm.my \"ginger\""
+        - "site:usm.my \"halia\""
+      types: ["theses", "research_papers"]
+
+international_sources:
+  databases:
+    - name: "CrossRef"
+      api_url: "https://api.crossref.org/works"
+      rate_limit: "50 requests per second"
+    
+    - name: "Semantic Scholar"
+      api_url: "https://api.semanticscholar.org/graph/v1/paper/search"
+      rate_limit: "100 requests per 5 minutes"
+    
+    - name: "Unpaywall"
+      api_url: "https://api.unpaywall.org/v2"
+      rate_limit: "100,000 requests per day"
+  
+  repositories:
+    - name: "CORE"
+      url: "https://core.ac.uk"
+      search_focus: "open_access"
+    
+    - name: "DOAJ"
+      url: "https://doaj.org"
+      search_focus: "open_access_journals"
+    
+    - name: "PubMed"
+      url: "https://pubmed.ncbi.nlm.nih.gov"
+      search_focus: "biomedical_literature"
+
+search_parameters:
+  max_results_per_query: 100
+  date_range:
+    start_year: 1990
+    end_year: 2025
+  language_priority: ["en", "ms"]
+  document_types: ["journal_article", "thesis", "technical_report", "conference_paper"]

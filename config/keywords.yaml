@@ -1,0 +1,45 @@
+# Keywords for Bentong Ginger Research
+# English keywords for comprehensive search (English sources only)
+
+english_core:
+  - "Bentong ginger"
+  - "Bentong ginger Zingiber officinale"
+  - "Bentong ginger gamma irradiation"
+  - "gamma irradiation ginger"
+  - "mutation breeding ginger"
+  - "mutation breeding Zingiber officinale"
+  - "bioactive compounds ginger"
+  - "agronomic performance ginger"
+  - "MARDI ginger"
+  - "Malaysian ginger research"
+  - "Zingiber officinale Malaysia"
+  - "ginger cultivation Malaysia"
+
+location_institution_terms:
+  - "Malaysia"
+  - "MARDI"
+  - "Universiti Putra Malaysia"
+  - "University of Malaya"
+  - "UKM"
+  - "USM"
+  - "Malaysian journals"
+  - "MyJurnal"
+
+# Search query templates
+search_templates:
+  google_scholar:
+    - '"Bentong ginger" OR "Zingiber officinale Bentong"'
+    - '"halia Bentong" AND "penyinaran gamma"'
+    - '"mutation breeding" AND "ginger" AND Malaysia'
+  
+  site_searches:
+    - 'site:mardi.gov.my "Bentong" OR "halia Bentong"'
+    - 'site:myjurnal.my "halia" OR "Bentong" OR "Zingiber"'
+    - 'site:upm.edu.my "ginger" AND "Bentong"'
+    - 'site:ukm.my "halia" AND "mutation"'
+  
+  boolean_queries:
+    - '"Bentong ginger" AND "gamma irradiation"'
+    - '"mutation breeding" AND "ginger" AND Malaysia'
+    - '"Zingiber officinale" AND "Malaysia"'
+    - '"MARDI" AND "ginger"'
