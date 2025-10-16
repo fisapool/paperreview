@@ -1,0 +1,339 @@
+2025-10-16 23:26:41,493 - __main__ - INFO - Starting Selenium-based PDF downloader
+2025-10-16 23:26:41,494 - __main__ - INFO - Starting Selenium-based download of 185 papers
+2025-10-16 23:26:41,494 - WDM - INFO - ====== WebDriver manager ======
+2025-10-16 23:26:42,087 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-16 23:26:42,579 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-16 23:26:44,332 - WDM - INFO - Driver [C:\Users\MYPC\.wdm\drivers\chromedriver\win64\141.0.7390.78\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-16 23:26:45,283 - __main__ - INFO - Chrome WebDriver initialized for PDF downloading
+2025-10-16 23:26:45,283 - __main__ - INFO - Downloading 1/185: Partial Characterization of an Enzymatic Extract f...
+2025-10-16 23:26:45,283 - __main__ - INFO - Downloading PDF from: https://doi.org/10.3390/molecules190812336
+2025-10-16 23:26:53,496 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:26:55,496 - __main__ - INFO - Downloading 2/185: Valorisation of bioactive compounds from Bentong g...
+2025-10-16 23:26:55,496 - __main__ - INFO - Downloading PDF from: https://doi.org/10.47836/ifrj.29.3.14
+2025-10-16 23:26:59,030 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:27:01,031 - __main__ - INFO - Downloading 3/185: Antioxidant Properties of Dried Ginger (Zingiber o...
+2025-10-16 23:27:01,031 - __main__ - INFO - Downloading PDF from: https://doi.org/10.3390/foods12010178
+2025-10-16 23:27:05,892 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:27:07,894 - __main__ - INFO - Downloading 4/185: COMPARATIVE BIOACTIVITIES OF ESSENTIAL OILS FROM K...
+2025-10-16 23:27:07,894 - __main__ - INFO - Downloading PDF from: https://doi.org/10.35382/tvujs.15.1.2025.113
+2025-10-16 23:28:25,400 - __main__ - INFO - Successfully downloaded: _TatWaiPhang_COMPARATIVE_BIOACTIVITIES_OF_E.pdf (4228 bytes)
+2025-10-16 23:28:27,401 - __main__ - INFO - Downloading 5/185: Evaluation of the Drying Kinetics of Swirling Flui...
+2025-10-16 23:28:27,401 - __main__ - INFO - Downloading PDF from: https://doi.org/10.21203/rs.3.rs-1732703/v1
+2025-10-16 23:28:35,695 - __main__ - INFO - Successfully downloaded: _SarmilaahDewiSubramaniam_Evaluation_of_the_Drying_Kinet.pdf (547247 bytes)
+2025-10-16 23:28:37,696 - __main__ - INFO - Downloading 6/185: Agong a bentong...
+2025-10-16 23:28:37,696 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1093/gmo/9781561592630.article.l2267682
+2025-10-16 23:28:45,112 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:28:47,112 - __main__ - INFO - Downloading 7/185: The Effect of Growth Regulatory Hormones with Vari...
+2025-10-16 23:28:47,112 - __main__ - INFO - Downloading PDF from: https://doi.org/10.36378/juatika.v7i2.4264
+2025-10-16 23:29:34,823 - __main__ - INFO - Successfully downloaded: _ArmanZulhamHasibuan_The_Effect_of_Growth_Regulator.pdf (2068 bytes)
+2025-10-16 23:29:36,824 - __main__ - INFO - Downloading 8/185: Enhancement of 6-gingerol extraction from Bentong ...
+2025-10-16 23:29:36,824 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/j.jcou.2023.102505
+2025-10-16 23:29:41,877 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:29:43,878 - __main__ - INFO - Downloading 9/185: Zeatin–auxin synergy and growing media optimizatio...
+2025-10-16 23:29:43,878 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/j.bcab.2025.103653
+2025-10-16 23:29:47,713 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:29:49,713 - __main__ - INFO - Downloading 10/185: Sensory, physicochemical and antioxidant propertie...
+2025-10-16 23:29:49,713 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/j.focha.2023.100459
+2025-10-16 23:29:53,503 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:29:55,504 - __main__ - INFO - Downloading 11/185: Micropropagation of Ginger (Zingiber officinale Ro...
+2025-10-16 23:29:55,504 - __main__ - INFO - Downloading PDF from: https://doi.org/10.3390/plants10040630
+2025-10-16 23:30:02,334 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:30:04,335 - __main__ - INFO - Downloading 12/185: Alterations in Microrhizome Induction, Shoot Multi...
+2025-10-16 23:30:04,335 - __main__ - INFO - Downloading PDF from: https://doi.org/10.3390/agronomy11020320
+2025-10-16 23:30:10,844 - __main__ - INFO - Successfully downloaded: _NisarAhmadZahid_Alterations_in_Microrhizome_In.pdf (351005 bytes)
+2025-10-16 23:30:12,845 - __main__ - INFO - Downloading 13/185: Discrimination and Recognition of Bentong Ginger B...
+2025-10-16 23:30:12,845 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1007/s12161-021-02167-1
+2025-10-16 23:30:21,731 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:30:23,732 - __main__ - INFO - Downloading 14/185: Semi refined carrageenan-nanocomposite film incorp...
+2025-10-16 23:30:23,732 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/j.matpr.2023.08.007
+2025-10-16 23:30:27,537 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:30:29,538 - __main__ - INFO - Downloading 15/185: Corrigendum to “Zeatin–auxin synergy and growing m...
+2025-10-16 23:30:29,538 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/j.bcab.2025.103680
+2025-10-16 23:30:33,560 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:30:35,561 - __main__ - INFO - Downloading 16/185: Bentong ginger oleoresin mitigates liver injury an...
+2025-10-16 23:30:35,561 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1111/1750-3841.16076
+2025-10-16 23:30:41,406 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:30:43,406 - __main__ - INFO - Downloading 17/185: SUBJECT-BASED CLASSROOMS: FEASIBILITY STUDY IN SEC...
+2025-10-16 23:30:43,406 - __main__ - INFO - Downloading PDF from: https://doi.org/10.35631/ijepc.4310010
+2025-10-16 23:31:08,000 - __main__ - ERROR - Error downloading PDF from https://doi.org/10.35631/ijepc.4310010: Message: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=141.0.7390.77)
+Stacktrace:
+	GetHandleVerifier [0x0x66fe83+66515]
+	GetHandleVerifier [0x0x66fec4+66580]
+	(No symbol) [0x0x45dc48]
+	(No symbol) [0x0x45b147]
+	(No symbol) [0x0x44e422]
+	(No symbol) [0x0x44fe1e]
+	(No symbol) [0x0x44e930]
+	(No symbol) [0x0x44e1e4]
+	(No symbol) [0x0x44deef]
+	(No symbol) [0x0x44be60]
+	(No symbol) [0x0x44c7fb]
+	(No symbol) [0x0x4617ce]
+	(No symbol) [0x0x4ed7f7]
+	(No symbol) [0x0x4cb1cc]
+	(No symbol) [0x0x4ecba7]
+	(No symbol) [0x0x4cafc6]
+	(No symbol) [0x0x49c2ca]
+	(No symbol) [0x0x49d154]
+	GetHandleVerifier [0x0x8c73b3+2521347]
+	GetHandleVerifier [0x0x8c2333+2500739]
+	GetHandleVerifier [0x0x697cd4+229924]
+	GetHandleVerifier [0x0x688238+165768]
+	GetHandleVerifier [0x0x68eced+193085]
+	GetHandleVerifier [0x0x678198+100072]
+	GetHandleVerifier [0x0x678330+100480]
+	GetHandleVerifier [0x0x6625ea+11066]
+	BaseThreadInitThunk [0x0x753a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-16 23:31:08,000 - __main__ - ERROR - Failed to download: Message: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=141.0.7390.77)
+Stacktrace:
+	GetHandleVerifier [0x0x66fe83+66515]
+	GetHandleVerifier [0x0x66fec4+66580]
+	(No symbol) [0x0x45dc48]
+	(No symbol) [0x0x45b147]
+	(No symbol) [0x0x44e422]
+	(No symbol) [0x0x44fe1e]
+	(No symbol) [0x0x44e930]
+	(No symbol) [0x0x44e1e4]
+	(No symbol) [0x0x44deef]
+	(No symbol) [0x0x44be60]
+	(No symbol) [0x0x44c7fb]
+	(No symbol) [0x0x4617ce]
+	(No symbol) [0x0x4ed7f7]
+	(No symbol) [0x0x4cb1cc]
+	(No symbol) [0x0x4ecba7]
+	(No symbol) [0x0x4cafc6]
+	(No symbol) [0x0x49c2ca]
+	(No symbol) [0x0x49d154]
+	GetHandleVerifier [0x0x8c73b3+2521347]
+	GetHandleVerifier [0x0x8c2333+2500739]
+	GetHandleVerifier [0x0x697cd4+229924]
+	GetHandleVerifier [0x0x688238+165768]
+	GetHandleVerifier [0x0x68eced+193085]
+	GetHandleVerifier [0x0x678198+100072]
+	GetHandleVerifier [0x0x678330+100480]
+	GetHandleVerifier [0x0x6625ea+11066]
+	BaseThreadInitThunk [0x0x753a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-16 23:31:10,001 - __main__ - INFO - Downloading 18/185: Ethnobotanical Study of Food Plant in Bentong Comm...
+2025-10-16 23:31:10,001 - __main__ - INFO - Downloading PDF from: https://doi.org/10.29244/medkon.24.3.278-286
+2025-10-16 23:31:14,553 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:31:16,555 - __main__ - INFO - Downloading 19/185: Modeling, drying kinetics, and antioxidant propert...
+2025-10-16 23:31:16,555 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1111/jfpe.14234
+2025-10-16 23:31:21,013 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:31:23,013 - __main__ - INFO - Downloading 20/185: Are Bentong ginger (Zingiber officinale) biosynthe...
+2025-10-16 23:31:23,013 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/j.onano.2024.100224
+2025-10-16 23:31:27,287 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:31:29,288 - __main__ - INFO - Downloading 21/185: From Field to Market: Assessing the Adoption and I...
+2025-10-16 23:31:29,288 - __main__ - INFO - Downloading PDF from: https://doi.org/10.2991/978-94-6463-666-6_20
+2025-10-16 23:31:36,130 - __main__ - INFO - Successfully downloaded: 2025_AbdelhakSenadjki_From_Field_to_Market_Assessin.pdf (767663 bytes)
+2025-10-16 23:31:38,131 - __main__ - INFO - Downloading 22/185: Identification of Gram Positive and Negative Bacte...
+2025-10-16 23:31:38,131 - __main__ - INFO - Downloading PDF from: https://doi.org/10.17576/jskm-2018-1602-01
+2025-10-16 23:31:42,841 - __main__ - WARNING - Error finding PDF links: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-10-16 23:31:42,850 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:31:44,851 - __main__ - INFO - Downloading 23/185: Figure 9 from: Al-Areer NW, Al Azzam KM, Al Omari ...
+2025-10-16 23:31:44,851 - __main__ - INFO - Downloading PDF from: https://doi.org/10.3897/pharmacia.70.e103936.figure9
+2025-10-16 23:31:57,410 - __main__ - INFO - Successfully downloaded: _NadeenWaleedAl-Areer_Figure_9_from_Al-Areer_NW_Al.pdf (159264 bytes)
+2025-10-16 23:31:59,411 - __main__ - INFO - Downloading 24/185: Ginger &amp; Rosa...
+2025-10-16 23:31:59,411 - __main__ - INFO - Downloading PDF from: https://doi.org/10.5040/9781350922648
+2025-10-16 23:32:07,103 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:32:09,104 - __main__ - INFO - Downloading 25/185: Petrographic Analysis of Bentong-Raub Suture Rock ...
+2025-10-16 23:32:09,104 - __main__ - INFO - Downloading PDF from: https://doi.org/10.35370/bjost.2023.5.1-12
+2025-10-16 23:32:12,578 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:32:14,578 - __main__ - INFO - Downloading 26/185: Pharmacology of Ginger...
+2025-10-16 23:32:14,578 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-17
+2025-10-16 23:32:31,899 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:32:33,900 - __main__ - INFO - Downloading 27/185: . Diseases of Ginger...
+2025-10-16 23:32:33,900 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-12
+2025-10-16 23:32:47,249 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:32:49,250 - __main__ - INFO - Downloading 28/185: Chemistry of Ginger...
+2025-10-16 23:32:49,250 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-7
+2025-10-16 23:33:10,892 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:33:12,893 - __main__ - INFO - Downloading 29/185: Heavy metals phytoremediation potential of Hevea b...
+2025-10-16 23:33:12,893 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1063/1.5028004
+2025-10-16 23:33:17,984 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:33:19,986 - __main__ - INFO - Downloading 30/185: Guide pratique du psychothérapeute humaniste...
+2025-10-16 23:33:19,986 - __main__ - INFO - Downloading PDF from: https://doi.org/10.3917/dunod.ginge.2011.01
+2025-10-16 23:33:25,374 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:33:27,374 - __main__ - INFO - Downloading 31/185: Ginger jar...
+2025-10-16 23:33:27,374 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1093/gao/9781884446054.article.t2072169
+2025-10-16 23:33:35,046 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:33:37,046 - __main__ - INFO - Downloading 32/185: Insect Pests of Ginger...
+2025-10-16 23:33:37,046 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-14
+2025-10-16 23:33:42,096 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:33:44,097 - __main__ - INFO - Downloading 33/185: A Practical Guide for the Humanistic Psychotherapi...
+2025-10-16 23:33:44,097 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445
+2025-10-16 23:33:49,936 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:33:51,938 - __main__ - INFO - Downloading 34/185: Botany and Crop Improvement of Ginger...
+2025-10-16 23:33:51,938 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-6
+2025-10-16 23:33:56,570 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:33:58,572 - __main__ - INFO - Downloading 35/185: Rogers, Ginger...
+2025-10-16 23:33:58,572 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1093/gmo/9781561592630.article.a2257971
+2025-10-16 23:34:05,317 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:34:07,318 - __main__ - INFO - Downloading 36/185: Ginger...
+2025-10-16 23:34:07,318 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/uspnf_m34965_03_01
+2025-10-16 23:34:12,875 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:34:14,876 - __main__ - INFO - Downloading 37/185: Poor Ginger...
+2025-10-16 23:34:14,876 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1093/owc/9780199608522.003.0045
+2025-10-16 23:34:20,873 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:34:22,873 - __main__ - INFO - Downloading 38/185: Ginger Production in Southeast Asia...
+2025-10-16 23:34:22,873 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-10
+2025-10-16 23:34:28,764 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:34:30,765 - __main__ - INFO - Downloading 39/185: . Tissue Culture and Biotechnology of Ginger...
+2025-10-16 23:34:30,765 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-8
+2025-10-16 23:34:35,950 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:34:37,951 - __main__ - INFO - Downloading 40/185: Ginger...
+2025-10-16 23:34:37,951 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/uspnf_m34965_02_01
+2025-10-16 23:34:41,659 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:34:43,660 - __main__ - INFO - Downloading 41/185: Pharmacological Properties of Ginger Combinations...
+2025-10-16 23:34:43,660 - __main__ - INFO - Downloading PDF from: https://doi.org/10.5772/intechopen.107214
+2025-10-16 23:34:51,723 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:34:53,724 - __main__ - INFO - Downloading 42/185: Postharvest and Industrial Processing of Ginger...
+2025-10-16 23:34:53,724 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-15
+2025-10-16 23:34:59,246 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:01,247 - __main__ - INFO - Downloading 43/185: The Bentong–Raub Suture Zone...
+2025-10-16 23:35:01,247 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/s1367-9120(00)00043-2
+2025-10-16 23:35:05,520 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:07,521 - __main__ - INFO - Downloading 44/185: WILD GINGER, WESTERN WILD GINGER, LONG-TAILED WILD...
+2025-10-16 23:35:07,521 - __main__ - INFO - Downloading PDF from: https://doi.org/10.2307/j.ctv21hrk34.107
+2025-10-16 23:35:12,272 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:14,273 - __main__ - INFO - Downloading 45/185: Production, Marketing, and Economics of Ginger...
+2025-10-16 23:35:14,273 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-16
+2025-10-16 23:35:19,544 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:21,544 - __main__ - INFO - Downloading 46/185: Prediction of Nonuniform Large Deformation in Deep...
+2025-10-16 23:35:21,544 - __main__ - INFO - Downloading PDF from: https://doi.org/10.2139/ssrn.4994822
+2025-10-16 23:35:26,317 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:28,318 - __main__ - INFO - Downloading 47/185: Properties and Medicinal Uses of Ginger...
+2025-10-16 23:35:28,318 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-18
+2025-10-16 23:35:33,760 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:35,761 - __main__ - INFO - Downloading 48/185: Ginger as a Spice and Flavorant...
+2025-10-16 23:35:35,761 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-19
+2025-10-16 23:35:41,087 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:43,089 - __main__ - INFO - Downloading 49/185: Yield Gaps and Constraints in Ginger...
+2025-10-16 23:35:43,089 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-20
+2025-10-16 23:35:48,364 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:50,365 - __main__ - INFO - Downloading 50/185: Seni Pertunjukan Teater Asera Berdasarkan Mitos To...
+2025-10-16 23:35:50,365 - __main__ - INFO - Downloading PDF from: https://doi.org/10.24821/resital.v13i1.498
+2025-10-16 23:35:55,821 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:35:57,822 - __main__ - INFO - Downloading 51/185: Smock (Shipp), Ginger...
+2025-10-16 23:35:57,822 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1093/gmo/9781561592630.article.j696500
+2025-10-16 23:36:38,959 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:36:40,960 - __main__ - INFO - Downloading 52/185: Bacterial Diseases of Ginger and Their Control...
+2025-10-16 23:36:40,960 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-13
+2025-10-16 23:37:08,723 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:37:10,724 - __main__ - INFO - Downloading 53/185: . Ginger in Africa and the Pacific Ocean Islands...
+2025-10-16 23:37:10,724 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-11
+2025-10-16 23:37:34,711 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:37:36,713 - __main__ - INFO - Downloading 54/185: Storage conditions and ripening of papaya ‘Bentong...
+2025-10-16 23:37:36,713 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/0304-4238(78)90009-2
+2025-10-16 23:37:40,880 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:37:42,881 - __main__ - INFO - Downloading 55/185: Phytochemicals Profiling, Antimicrobial Activity a...
+2025-10-16 23:37:42,881 - __main__ - INFO - Downloading PDF from: https://doi.org/10.3390/plants11111466
+2025-10-16 23:37:48,846 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:37:50,847 - __main__ - INFO - Downloading 56/185: Anti-Inflammatory and Antioxidant Activities of Gi...
+2025-10-16 23:37:50,847 - __main__ - INFO - Downloading PDF from: https://doi.org/10.5772/intechopen.108611
+2025-10-16 23:37:59,273 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:38:01,273 - __main__ - INFO - Downloading 57/185: Powdered Ginger...
+2025-10-16 23:38:01,273 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/uspnf_m34967_01_01
+2025-10-16 23:38:05,514 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:38:07,516 - __main__ - INFO - Downloading 58/185: Deontology...
+2025-10-16 23:38:07,516 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-9
+2025-10-16 23:38:51,400 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:38:53,401 - __main__ - INFO - Downloading 59/185: Rhizome fly and rhizome rot on ginger....
+2025-10-16 23:38:53,401 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1079/pwkb.20177801269
+2025-10-16 23:38:58,109 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:00,110 - __main__ - INFO - Downloading 60/185: Ginger Tincture...
+2025-10-16 23:39:00,110 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/uspnf_m34975_04_01
+2025-10-16 23:39:04,443 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:06,444 - __main__ - INFO - Downloading 61/185: Buderim ginger: An export success story: A history...
+2025-10-16 23:39:06,444 - __main__ - INFO - Downloading PDF from: https://doi.org/10.14264/190065
+2025-10-16 23:39:11,982 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:13,983 - __main__ - INFO - Downloading 62/185: Ginger Tincture...
+2025-10-16 23:39:13,983 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/uspnf_m34975_05_01
+2025-10-16 23:39:18,417 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:20,418 - __main__ - INFO - Downloading 63/185: Landscape Perspective to River Pollution: A Case S...
+2025-10-16 23:39:20,418 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1007/978-981-15-8358-2_2
+2025-10-16 23:39:26,146 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:28,147 - __main__ - INFO - Downloading 64/185: Ginger Nutrition...
+2025-10-16 23:39:28,147 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1007/978-3-030-29189-1_20
+2025-10-16 23:39:33,726 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:35,727 - __main__ - INFO - Downloading 65/185: Powdered Ginger...
+2025-10-16 23:39:35,727 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/uspnf_m34967_02_01
+2025-10-16 23:39:39,896 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:41,897 - __main__ - INFO - Downloading 66/185: Ginger Capsules...
+2025-10-16 23:39:41,897 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/uspnf_m34971_04_01
+2025-10-16 23:39:46,069 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:48,069 - __main__ - INFO - Downloading 67/185: Ginger Oil...
+2025-10-16 23:39:48,069 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/fcc_f100979_03_01
+2025-10-16 23:39:52,749 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:39:54,750 - __main__ - INFO - Downloading 68/185: Ginger Capsules...
+2025-10-16 23:39:54,750 - __main__ - INFO - Downloading PDF from: https://doi.org/10.31003/uspnf_m34971_03_01
+2025-10-16 23:39:58,688 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:40:00,690 - __main__ - INFO - Downloading 69/185: Ginger Production in India and Other South Asian C...
+2025-10-16 23:40:00,690 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1201/9781420023367-9
+2025-10-16 23:40:17,655 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:40:19,655 - __main__ - INFO - Downloading 70/185: First difficulties...
+2025-10-16 23:40:19,655 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-5
+2025-10-16 23:41:15,997 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:41:17,997 - __main__ - INFO - Downloading 71/185: Notch 1 Signalling Inhibits Cardiomyocyte Apoptosi...
+2025-10-16 23:41:17,997 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/j.hlc.2013.07.004
+2025-10-16 23:41:22,695 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:41:24,696 - __main__ - INFO - Downloading 72/185: Review for "Ginger waste as a potential feedstock ...
+2025-10-16 23:41:24,696 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1039/d2su00099g/v2/review1
+2025-10-16 23:41:31,938 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:41:33,938 - __main__ - INFO - Downloading 73/185: Polyprenols from the needles of Taxus chinensis va...
+2025-10-16 23:41:33,938 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/j.fitote.2012.01.007
+2025-10-16 23:41:38,344 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:41:40,345 - __main__ - INFO - Downloading 74/185: Ginger Morris Caughman Papers...
+2025-10-16 23:41:40,345 - __main__ - INFO - Downloading PDF from: https://doi.org/10.18785/fa.dg1241
+2025-10-16 23:41:44,728 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:41:46,729 - __main__ - INFO - Downloading 75/185: Review for "Ginger waste as a potential feedstock ...
+2025-10-16 23:41:46,729 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1039/d2su00099g/v1/review2
+2025-10-16 23:41:52,274 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:41:54,276 - __main__ - INFO - Downloading 76/185: Dispelling common preconceptions...
+2025-10-16 23:41:54,276 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-6
+2025-10-16 23:42:01,577 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:42:03,577 - __main__ - INFO - Downloading 77/185: Ginger Physiology...
+2025-10-16 23:42:03,577 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1007/978-3-030-29189-1_17
+2025-10-16 23:42:11,673 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:42:13,675 - __main__ - INFO - Downloading 78/185: Ginger Nutrition...
+2025-10-16 23:42:13,675 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1016/b978-0-12-394801-4.00020-x
+2025-10-16 23:42:17,641 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:42:19,642 - __main__ - INFO - Downloading 79/185: Group work...
+2025-10-16 23:42:19,642 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-13
+2025-10-16 23:42:25,453 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:42:27,453 - __main__ - INFO - Downloading 80/185: Working with couples...
+2025-10-16 23:42:27,453 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-14
+2025-10-16 23:42:32,922 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:42:34,923 - __main__ - INFO - Downloading 81/185: The first client...
+2025-10-16 23:42:34,923 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-2
+2025-10-16 23:42:40,113 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:42:42,114 - __main__ - INFO - Downloading 82/185: The Biotechnology of Ginger...
+2025-10-16 23:42:42,114 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1007/978-3-030-29189-1_19
+2025-10-16 23:42:48,832 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:42:50,833 - __main__ - INFO - Downloading 83/185: Review for "Ginger waste as a potential feedstock ...
+2025-10-16 23:42:50,833 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1039/d2su00099g/v1/review1
+2025-10-16 23:42:56,262 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:42:58,262 - __main__ - INFO - Downloading 84/185: The Diseases of Ginger...
+2025-10-16 23:42:58,262 - __main__ - INFO - Downloading PDF from: https://doi.org/10.1007/978-3-030-29189-1_21
+2025-10-16 23:43:04,032 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:43:06,032 - __main__ - INFO - Downloading 85/185: Introductory Chapter: Studies on Ginger...
+2025-10-16 23:43:06,032 - __main__ - INFO - Downloading PDF from: https://doi.org/10.5772/intechopen.89796
+2025-10-16 23:43:15,874 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:43:17,875 - __main__ - INFO - Downloading 86/185: Psychotherapy and society...
+2025-10-16 23:43:17,875 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-7
+2025-10-16 23:43:27,958 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:43:29,959 - __main__ - INFO - Downloading 87/185: Diseases of Ginger...
+2025-10-16 23:43:29,959 - __main__ - INFO - Downloading PDF from: https://doi.org/10.5772/intechopen.88839
+2025-10-16 23:43:40,558 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:43:42,559 - __main__ - INFO - Downloading 88/185: Tools and techniques...
+2025-10-16 23:43:42,559 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-10
+2025-10-16 23:43:56,279 - __main__ - ERROR - Failed to download: Unknown error
+2025-10-16 23:43:58,280 - __main__ - INFO - Downloading 89/185: As the therapy unfolds ......
+2025-10-16 23:43:58,280 - __main__ - INFO - Downloading PDF from: https://doi.org/10.4324/9780429471445-8

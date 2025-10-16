@@ -4,3 +4,13 @@ https://example.com/paper2,2025-10-16T23:07:23.865902,error,,0,404 Client Error:
 https://mardi.gov.my/technical/bentong-ginger,2025-10-16T23:07:24.915094,error,,0,"HTTPSConnectionPool(host='mardi.gov.my', port=443): Max retries exceeded with url: /pdf/bentong-ginger.pdf (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x00000156F4BCC750>: Failed to resolve 'mardi.gov.my' ([Errno 11001] getaddrinfo failed)""))"
 https://example.com/paper4,2025-10-16T23:07:56.884791,error,,0,"HTTPSConnectionPool(host='example.com', port=443): Read timed out. (read timeout=30)"
 https://example.com/paper5,2025-10-16T23:08:28.546924,error,,0,"HTTPSConnectionPool(host='example.com', port=443): Read timed out. (read timeout=30)"
+https://doi.org/10.3390/molecules190812336,2025-10-16T23:25:56.304070,error,,0,403 Client Error: Forbidden for url: https://www.mdpi.com/1420-3049/19/8/12336
+https://doi.org/10.47836/ifrj.29.3.14,2025-10-16T23:26:07.468023,success,sources\raw_pdfs\VadiAgian_Valorisation_of_bioactive_compounds_from_Bentong_g_CrossRef.pdf,7111799,
+https://doi.org/10.3390/foods12010178,2025-10-16T23:26:08.728881,error,,0,403 Client Error: Forbidden for url: https://www.mdpi.com/2304-8158/12/1/178
+https://doi.org/10.35382/tvujs.15.1.2025.113,2025-10-16T23:26:16.425370,error,,0,Not a PDF file (content-type: text/html; charset=utf-8)
+https://doi.org/10.21203/rs.3.rs-1732703/v1,2025-10-16T23:26:18.562069,error,,0,Not a PDF file (content-type: text/html; charset=utf-8)
+https://doi.org/10.1093/gmo/9781561592630.article.l2267682,2025-10-16T23:26:20.671056,error,,0,Not a PDF file (content-type: text/html; charset=utf-8)
+https://doi.org/10.36378/juatika.v7i2.4264,2025-10-16T23:26:28.251969,error,,0,Not a PDF file (content-type: text/html; charset=utf-8)
+https://doi.org/10.1016/j.jcou.2023.102505,2025-10-16T23:26:30.742395,error,,0,Not a PDF file (content-type: text/html;charset=utf-8)
+https://doi.org/10.1016/j.bcab.2025.103653,2025-10-16T23:26:33.110032,error,,0,Not a PDF file (content-type: text/html;charset=utf-8)
+https://doi.org/10.1016/j.focha.2023.100459,2025-10-16T23:26:35.433028,error,,0,Not a PDF file (content-type: text/html;charset=utf-8)

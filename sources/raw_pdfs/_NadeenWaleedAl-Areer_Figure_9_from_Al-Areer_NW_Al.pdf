@@ -1,0 +1,1324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//TaxonX//DTD Taxonomic Treatment Publishing DTD v0 20100105//EN" "../../nlm/tax-treatment-NS0.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:tp="http://www.plazi.org/taxpub" article-type="research-article" dtd-version="3.0" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">89</journal-id>
+      <journal-id journal-id-type="index">urn:lsid:arphahub.com:pub:CCBBD2E1-BDAF-5702-AE4B-0E4910A4C7D6</journal-id>
+      <journal-title-group>
+        <journal-title xml:lang="en">Pharmacia</journal-title>
+        <abbrev-journal-title xml:lang="en">PHAR</abbrev-journal-title>
+      </journal-title-group>
+      <issn pub-type="ppub">0428-0296</issn>
+      <issn pub-type="epub">2603-557X</issn>
+      <publisher>
+        <publisher-name>Bulgarian Pharmaceutical Scientific Society</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.3897/pharmacia.70.e103936</article-id>
+      <article-id pub-id-type="publisher-id">103936</article-id>
+      <article-categories>
+        <subj-group subj-group-type="heading">
+          <subject>Research Article</subject>
+        </subj-group>
+        <subj-group subj-group-type="scientific_subject">
+          <subject>Pharmaceutics</subject>
+          <subject>Pharmacology</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>﻿Quantitative analysis of total phenolic and flavonoid compounds in different extracts from ginger plant (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic>) and evaluation of their anticancer effect against colorectal cancer cell lines</article-title>
+      </title-group>
+      <contrib-group content-type="authors">
+        <contrib contrib-type="author" corresp="no">
+          <name name-style="western">
+            <surname>Al-Areer</surname>
+            <given-names>Nadeen Waleed</given-names>
+          </name>
+          <xref ref-type="aff" rid="A1">1</xref>
+        </contrib>
+        <contrib contrib-type="author" corresp="yes">
+          <name name-style="western">
+            <surname>Al Azzam</surname>
+            <given-names>Khaldun M.</given-names>
+          </name>
+          <email xlink:type="simple">azzamkha@gmail.com</email>
+          <uri content-type="orcid">https://orcid.org/0000-0003-4097-6991</uri>
+          <xref ref-type="aff" rid="A1">1</xref>
+        </contrib>
+        <contrib contrib-type="author" corresp="no">
+          <name name-style="western">
+            <surname>Al Omari</surname>
+            <given-names>Rima H.</given-names>
+          </name>
+          <xref ref-type="aff" rid="A1">1</xref>
+        </contrib>
+        <contrib contrib-type="author" corresp="no">
+          <name name-style="western">
+            <surname>Al-Deeb</surname>
+            <given-names>Ibrahim</given-names>
+          </name>
+          <xref ref-type="aff" rid="A1">1</xref>
+        </contrib>
+        <contrib contrib-type="author" corresp="no">
+          <name name-style="western">
+            <surname>Bekbayeva</surname>
+            <given-names>Lyazzat</given-names>
+          </name>
+          <uri content-type="orcid">https://orcid.org/0000-0002-0804-1259</uri>
+          <xref ref-type="aff" rid="A2">2</xref>
+        </contrib>
+        <contrib contrib-type="author" corresp="no">
+          <name name-style="western">
+            <surname>Negim</surname>
+            <given-names>El-Sayed</given-names>
+          </name>
+          <uri content-type="orcid">https://orcid.org/0000-0002-4370-8995</uri>
+          <xref ref-type="aff" rid="A3">3</xref>
+          <xref ref-type="aff" rid="A4">4</xref>
+        </contrib>
+      </contrib-group>
+      <aff id="A1">
+        <label>1</label>
+        <addr-line content-type="verbatim">Pharmacological and Diagnostic Research Center (PDRC), Department of Pharmaceutical Sciences, Faculty of Pharmacy, Al-Ahliyya Amman University, Amman 19328, Jordan</addr-line>
+        <institution>Al-Ahliyya Amman University</institution>
+        <addr-line content-type="city">Amman</addr-line>
+        <country>Jordan</country>
+      </aff>
+      <aff id="A2">
+        <label>2</label>
+        <addr-line content-type="verbatim">National Nanotechnology Open Laboratory, Al-Faraby Kazakh National University, 71, Al-Faraby av., 050040, Almaty, Kazakhstan</addr-line>
+        <institution>Al-Faraby Kazakh National University</institution>
+        <addr-line content-type="city">Almaty</addr-line>
+        <country>Kazakhstan</country>
+      </aff>
+      <aff id="A3">
+        <label>3</label>
+        <addr-line content-type="verbatim">School of Petroleum Engineering, Satbayev University, 22 Satpayev Street, 050013 Almaty, Kazakhstan</addr-line>
+        <institution>Satbayev University</institution>
+        <addr-line content-type="city">Almaty</addr-line>
+        <country>Kazakhstan</country>
+      </aff>
+      <aff id="A4">
+        <label>4</label>
+        <addr-line content-type="verbatim">School of Materials Science and Green Technologies, Kazakh-British Technical University, 59 Tole bi St., 050000, Almaty, Kazakhstan</addr-line>
+        <institution>Kazakh-British Technical University</institution>
+        <addr-line content-type="city">Almaty</addr-line>
+        <country>Kazakhstan</country>
+      </aff>
+      <author-notes>
+        <fn fn-type="corresp">
+          <p>Corresponding author: Khaldun M. Al Azzam (<email xlink:type="simple">azzamkha@gmail.com</email>,<email xlink:type="simple">azzamkha@yahoo.com</email>)</p>
+        </fn>
+      </author-notes>
+      <pub-date pub-type="collection">
+        <year>2023</year>
+      </pub-date>
+      <pub-date pub-type="epub">
+        <day>02</day>
+        <month>10</month>
+        <year>2023</year>
+      </pub-date>
+      <volume>70</volume>
+      <issue>4</issue>
+      <fpage>905</fpage>
+      <lpage>919</lpage>
+      <uri content-type="arpha" xlink:href="http://openbiodiv.net/12862D8F-D6B4-55CD-B201-43C9E244E29D">12862D8F-D6B4-55CD-B201-43C9E244E29D</uri>
+      <history>
+        <date date-type="received">
+          <day>23</day>
+          <month>03</month>
+          <year>2023</year>
+        </date>
+        <date date-type="accepted">
+          <day>01</day>
+          <month>09</month>
+          <year>2023</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>Nadeen Waleed Al-Areer, Khaldun M. Al Azzam, Rima H. Al Omari, Ibrahim Al-Deeb, Lyazzat Bekbayeva, El-Sayed Negim</copyright-statement>
+        <license license-type="creative-commons-attribution" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">
+          <license-p>This is an open access article distributed under the terms of the Creative Commons Attribution License (CC BY 4.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+        </license>
+      </permissions>
+      <abstract>
+        <label>﻿Abstract</label>
+        <p><bold>Objectives</bold>: To quantify quercetin, gallic acid, rutin, naringin, and caffeic acid in the rhizome of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> different extracts in seven different solvents (methanol, ethanol, ethyl acetate, water, dichloromethane, chloroform, and <italic>n</italic>-hexane), for the first time, using HPLC/UV. Also, to study the anticancer activity of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> different extracts by evaluating its <italic>in vitro</italic> toxicity on HT-29 colorectal cancer cell line.</p>
+        <p><bold>Methods</bold>: The fresh and dried rhizomes were extracted using Soxhlet (<abbrev xlink:title="Soxhlet" id="ABBRID0EHG">SOX</abbrev>) and maceration (<abbrev xlink:title="maceration" id="ABBRID0ELG">MAC</abbrev>) methods. Separation of compounds was conducted using HPLC. The cell line used for <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0EPG">MTT</abbrev> cell proliferation assay antiproliferative; is HT-29 (HTB-38) colorectal adenocarcinoma.</p>
+        <p><bold>Results</bold>: The <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0EXG">MTT</abbrev> test indicated that powder ginger extracted by <abbrev xlink:title="maceration" id="ABBRID0E2G">MAC</abbrev> or <abbrev xlink:title="Soxhlet" id="ABBRID0E6G">SOX</abbrev> showed high cytotoxicity activity (IC<sub>50</sub>&lt;50) against HT-29 cells, except water using <abbrev xlink:title="Soxhlet" id="ABBRID0EFH">SOX</abbrev>, which showed mild cytotoxicity activity. The fresh ginger extracted by <abbrev xlink:title="maceration" id="ABBRID0EJH">MAC</abbrev> using dichloromethane and those extracted by <abbrev xlink:title="Soxhlet" id="ABBRID0ENH">SOX</abbrev> using ethyl acetate showed strong cytotoxicity activity (IC<sub>50</sub> &lt;50).</p>
+        <p><bold>Conclusion</bold>: The phenolic and flavonoid contents of ginger can vary depending on the different extracts from ginger plant. Also, HPLC results revealed that quercetin was the highest in all extracts.</p>
+      </abstract>
+      <kwd-group>
+        <label>Keywords</label>
+        <kwd>Colorectal cancer</kwd>
+        <kwd>Soxhlet</kwd>
+        <kwd>
+          <italic>
+            <tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name>
+          </italic>
+        </kwd>
+        <kwd>HPLC</kwd>
+      </kwd-group>
+      <funding-group>
+        <funding-statement>Al-Ahliyya Amman University</funding-statement>
+      </funding-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec sec-type="﻿Introduction" id="SECID0EOAAC">
+      <title>﻿Introduction</title>
+      <p>Medicinal plants are a substantial source of health impact on the human body. Ginger is the most cultivated plant throughout the country because of its distinguished characteristics of the refreshing aroma and pungent taste as well as their essential constituents in worldwide cuisines and as a food additive in cooking (<xref ref-type="bibr" rid="B8">Ezez and Tefera 2021</xref>). In China and India Ginger has been used as a medicinal spice. It has been used for medicinal purposes in France and Germany since the ninth century, and in England since the tenth (<xref ref-type="bibr" rid="B17">Munda et al. 2018</xref>).</p>
+      <p>Ginger (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic>) belongs to the <tp:taxon-name><tp:taxon-name-part taxon-name-part-type="family">Zingiberaceae</tp:taxon-name-part></tp:taxon-name> family and the <tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part></tp:taxon-name> genus. It is a plant that is extensively used and available all over the world as a culinary and herbal medicine (<xref ref-type="bibr" rid="B12">Mao et al. 2019</xref>). A variety of bioactive substances exist in plant parts, some of which include phenolic, flavonoids, and essential oils. It has various biological potency such as antioxidant, anti-inflammatory, anti-bacterial, anti-tumor, anti-aging, and other properties.</p>
+      <p><italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic>, particularly the ginger root, has long been used as a substitution herbal medicine to treat several ailments such as headaches, emesis, colds, and nausea. Furthermore, many studies reported that ginger prevents and controls a variety of illnesses, including, cardiovascular diseases, neurodegeneration diseases, obesity, diabetes mellitus, chemotherapy-induced nausea and vomiting, and respiratory illnesses (<xref ref-type="bibr" rid="B12">Mao et al. 2019</xref>). Furthermore, the anti-inflammation, antioxidative, anti-carcinogenic, and anti-mutagenic effects of ginger have lately received a lot of attention. Ginger includes several bioactive chemicals, such as gingerols, paradols, and shogaols, which have been associated with considerable flavoring and health advantages (<xref ref-type="bibr" rid="B21">Shao et al. 2010</xref>). Moreover, ginger is usually considered a pain killer for arthritis, muscle aches, chest pain, backache, and menstrual pain. In addition, <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> was reported as an anti- inflammatory agent in curing cough, upper respiratory tract infections, and bronchitis. The bioactive constituent of ginger can be used as a purgative and gastric antacid ailment. Also, it shows a good source of warming effect by boosting circulation and reducing the blood pressure of the body (Prasad and Tyagi 2015).</p>
+      <p>Cancer poses a major threat to human existence. For the treatment of cancer, a variety of methods have been devised, including surgery, radiotherapy, chemotherapy, and targeted therapy. Because of all these treatments, the rate of malignancy has stabilized in women and has declined in males during the last ten years (2006–2015), and the percentage death of malignant has also declined over the same years (2007–2016) (<xref ref-type="bibr" rid="B27">Yang et al. 2020</xref>). Conventional cancer treatments, though, only provide the action on selected kinds of malignant tumors. Metastasis, recurrence, heterogeneity, resistance to chemotherapy as well as radiotherapy, and avoiding immunological detection are the main reasons for cancer treatment failure (<xref ref-type="bibr" rid="B27">Yang et al. 2020</xref>). One of the most typical malignancies is colorectal cancer (<abbrev xlink:title="colorectal cancer" id="ABBRID0ECDAC">CRC</abbrev>). It is closely tied to the global mortality rate from cancer and is the fourth biggest cause of malignant tumor-related deaths globally (Huang et al. 2019). Chemotherapy and surgery are the two key components of the current clinical <abbrev xlink:title="colorectal cancer" id="ABBRID0EGDAC">CRC</abbrev> treatment. Finding new and more potent medications for the treatment of <abbrev xlink:title="colorectal cancer" id="ABBRID0EKDAC">CRC</abbrev> is urgently needed, nonetheless, due to the development of side effects and the emergence of drug resistance. Numerous studies have shown that numerous natural products have potent anti-<abbrev xlink:title="colorectal cancer" id="ABBRID0EODAC">CRC</abbrev> properties and could replace chemotherapeutic medications in the treatment of <abbrev xlink:title="colorectal cancer" id="ABBRID0ESDAC">CRC</abbrev> (Huang et al. 2019).</p>
+      <p>Tanweer et al. carried out a comparison between the content of 6-gingerol in extracts of different parts of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> including flowers, leaves, and rhizome using HPLC and the findings proved that a maximum of 6-gingerol was present in ginger leaves (4.9 mg/g) tackled by ginger flowers (2.87 mg/g) and ginger rhizome (1.03 mg/g).</p>
+      <p>Moreover, Pawar et al., quantified 6-gingerol from different ginger cultivars using Reverse Phase HPLC. The examination was determined by two methods including antioxidant capacity using DPPH and FRAP (ferric-reducing antioxidant power) assays. Ginger rhizomes were collected from various regions of India. Acetonitrile and methanol were utilized in the HPLC analysis. The cultivars with high 6-gingerol content had the strongest free radical scavenging activities and this was also supported by the statistically highly significant correlation between the two. Rio De Janeiro rhizome cultivars manifested a good origin for gingerol and its derivatives among twelve different ginger cultivars (<xref ref-type="bibr" rid="B18">Pawar et al. 2011</xref>). In addition, for the antioxidant assay both extracts showed a high level of inhibitory activity with free radical scavenging activity, findings also reported a high and significant in <italic>vitro</italic> antioxidant activity in all tests performed, which are all coherent with several other research, of the radical scavenging test (<xref ref-type="bibr" rid="B18">Pawar et al. 2011</xref>). The results discovered were consistent with those reported by Ghasemzadeh et al. who found a powerful action in scavenging the methanolic extracts in various parts of two kinds of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Z.</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> (<xref ref-type="bibr" rid="B18">Pawar et al. 2011</xref>).</p>
+      <p>According to the findings revealed in the study of Ezez and Tefera, The type and polarity of the solvents used have a crucial impact on the quantity and quality of phenols extraction. High-polarity solvents are responsible for extracting the highest quantities of phenols. First of all, methanol showed greater extraction capacity for phenolics from the ginger rhizome (1183.813 mg <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EAFAC">GAE</abbrev>/100 g extract dry weight). Followed by ethanol extract of Ayikel specimen (1009.917 mg <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EEFAC">GAE</abbrev>/100 g extract dry weight). Similarly, the methanol extract for the Mandura specimen showed high phenolic content (1022.409 mg <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EIFAC">GAE</abbrev>/100 g extract dry weight), while the ethanol extract exhibited only 941.847 mg <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EMFAC">GAE</abbrev>/100 g extract dry weight. Therefore, compared to other solvents, methanol was the most effective at extracting phenols from <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic>. Moreover, regarding the antioxidant effects of ginger. High antioxidant activity is seen in methanolic, ethanolic, ethyl acetate, and acetone extracts, respectively (<xref ref-type="bibr" rid="B8">Ezez and Tefera 2021</xref>).</p>
+      <p>In Fernández et al. three <abbrev xlink:title="colorectal cancer" id="ABBRID0EBGAC">CRC</abbrev> cell lines (Colorectal carcinoma cell line (ATCC CCL- 247) (HCT116), Human Colorectal Adenocarcinoma Cell Line (ATCC HTB-38) (HT-29) and Transplantable human carcinoma cell line derived from lung metastasis of colon carcinoma (T84)) were used to investigate five flavonoids for their potential as anticancer medications. These cell lines show three distinct tumor phases, including one that is metastatic. Even better than the therapeutic medicine 5-fluorouracil (5-FU), Xanthohumol demonstrated the strongest anticancer activity on the three cancer cell lines. Apigenin and luteolin, on the other hand, demonstrated relatively weaker anticancer activity on these cancer cell lines but, in the case of HCT116, exhibited a synergistic effect when combined with 5-FU, which may be of clinical significance <xref ref-type="bibr" rid="B9">Fernández et al. 2021</xref>).</p>
+      <p>Additionally, a review of the literature revealed that these flavonoids exhibit highly intriguing palliative effects on clinical symptoms including diarrhea, mucositis, neuropathic pain, and others frequently connected to the chemotherapy treatment of <abbrev xlink:title="colorectal cancer" id="ABBRID0ELGAC">CRC</abbrev>. By simultaneously reducing significant 5-FU chemotherapy side effects and amplifying the anticancer effects of the drug, flavonoids may offer a dual benefit for combination therapy (<xref ref-type="bibr" rid="B9">Fernández et al. 2021</xref>).</p>
+      <p>To assess the anticancer effects of ethanolic Ginger Extract (<abbrev xlink:title="Ginger Extract" id="ABBRID0EVGAC">GE</abbrev>) on HCT-116 colon cells and colorectal cancers brought on by dimethylhydrazine (<abbrev xlink:title="dimethylhydrazine" id="ABBRID0EZGAC">DMH</abbrev>), Abdel-Rasol et al. used <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0E4GAC">MTT</abbrev> assay to quantify the antiproliferative activity, and quantitative reverse transcription polymerase chain reaction (<abbrev xlink:title="quantitative reverse transcription polymerase chain reaction" id="ABBRID0EBHAC">q-RTPCR</abbrev>) was used to evaluate the gene expression. Rats were randomly assigned to one of five groups for the antitumor study; control, group two received 300 mg/kg of <abbrev xlink:title="Ginger Extract" id="ABBRID0EFHAC">GE</abbrev> orally for 21 weeks, group three received an s/c injection of <abbrev xlink:title="dimethylhydrazine" id="ABBRID0EJHAC">DMH</abbrev> for 9 weeks, and groups four and five received <abbrev xlink:title="dimethylhydrazine" id="ABBRID0ENHAC">DMH</abbrev> and then received cisplatin (2.5 mg/kg) or <abbrev xlink:title="Ginger Extract" id="ABBRID0ERHAC">GE</abbrev>, respectively, for 21 weeks (<xref ref-type="bibr" rid="B1">Abdel-Rasol et al. 2022</xref>). Results showed that <abbrev xlink:title="Ginger Extract" id="ABBRID0EZHAC">GE</abbrev> had an IC<sub>50</sub> of 12.5 g/mL, therefore, <abbrev xlink:title="Ginger Extract" id="ABBRID0E6HAC">GE</abbrev> demonstrated significant antiproliferative action by activating both intrinsic and extrinsic apoptotic pathways.</p>
+      <p>In terms of its ameliorative benefits, <abbrev xlink:title="Ginger Extract" id="ABBRID0EFIAC">GE</abbrev> was superior to cisplatin and was able to reverse all of <abbrev xlink:title="dimethylhydrazine" id="ABBRID0EJIAC">DMH</abbrev>’s prior negative effects without causing the hepatotoxicity or nephrotoxicity that were observed in the group receiving <abbrev xlink:title="dimethylhydrazine" id="ABBRID0ENIAC">DMH</abbrev> and cisplatin (<xref ref-type="bibr" rid="B1">Abdel-Rasol et al. 2022</xref>). The findings of this study demonstrated that <abbrev xlink:title="Ginger Extract" id="ABBRID0EVIAC">GE</abbrev> has a greater anticancer effect against <abbrev xlink:title="dimethylhydrazine" id="ABBRID0EZIAC">DMH</abbrev>-induced-<abbrev xlink:title="colorectal cancer" id="ABBRID0E4IAC">CRC</abbrev> than cisplatin. In addition to being less harmful than cisplatin, <abbrev xlink:title="Ginger Extract" id="ABBRID0EBJAC">GE</abbrev> did not cause hepatotoxicity or nephrotoxicity. <abbrev xlink:title="Ginger Extract" id="ABBRID0EFJAC">GE</abbrev> possesses carcinostatic action and induces apoptosis (<xref ref-type="bibr" rid="B1">Abdel-Rasol et al. 2022</xref>).</p>
+      <p>Mahomoodally et al. discovered that certain colon cancer cell lines, including the cells isolated from the large intestine of a male Dukes C colorectal cancer patient (HCT15), Colorectal carcinoma cell line HCT116 (ATCC CCL-247), and Human Colorectal Adenocarcinoma Cell Line HT29 (ATCC HTB-38) cells, are cytotoxic to ginger and its bioactive derivatives. In colorectal cancer cells, 6-gingerol was found to induce apoptosis by enhancing the regulation of NAG-1 and suppressing the G1 cell cycle which is identified as the primary phase of the four phases in the cell cycle, through the down regulation of cyclin D1 that plays an important role in the regulation of proliferation. The activity of 6-gingerol appears to be mediated by several processes, including protein breakdown. Through the suppression of MAPK/AP-1 signaling, 6-gingerol also promoted caspase-dependent apoptosis and stopped phorbol myristate acetate-induced growth in colon cancer cells. In addition, it was shown that the Bcl-2 family may function as a key regulator since 6-shogaol triggered apoptosis largely through the mitochondrial pathway (<xref ref-type="bibr" rid="B2">Abubakar and Haque 2020</xref>).</p>
+      <p>The current research aims to separate and quantify the following compounds: quercetin, gallic acid, rutin, naringin, and caffeic acid (Fig. <xref ref-type="fig" rid="F1">1</xref>) that might be present in rhizome of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> different extracts using seven different solvents namely, ethanol, methanol, ethyl acetate, water, dichloromethane, chloroform and <italic>n</italic>-hexane using maceration and Soxhlet methods. The total phenolic compounds and total flavonoid compounds will be quantitatively determined. Additionally, each compound of quercetin, gallic acid, rutin, naringin, and caffeic acid will be quantitively determined in a single-run analysis using HPLC/UV detector. Lastly, to study the anticancer activity of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> different extracts (28 extracts) by evaluating its <italic>in vitro</italic> toxicity on HT-29 colorectal cancer cell line.</p>
+      <fig id="F1" position="float" orientation="portrait">
+        <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure1</object-id>
+        <object-id content-type="arpha">CB27C10E-D393-594E-8085-F3362E2ED919</object-id>
+        <label>Figure 1.</label>
+        <caption>
+          <p>The chemical structures of the components studied in <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> extracts.</p>
+        </caption>
+        <graphic xlink:href="pharmacia-70-e103936-g001.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915148.jpg">
+          <uri content-type="original_file">https://binary.pensoft.net/fig/915148</uri>
+        </graphic>
+      </fig>
+    </sec>
+    <sec sec-type="materials|methods" id="SECID0ELLAC">
+      <title>﻿Materials and methods</title>
+      <sec sec-type="﻿Plant material" id="SECID0EPLAC">
+        <title>﻿Plant material</title>
+        <p>Rhizomes of fresh <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> and crude ginger extracts were purchased from a local market and herbalist in Jordan.</p>
+      </sec>
+      <sec sec-type="﻿Chemicals and reagents" id="SECID0EAMAC">
+        <title>﻿Chemicals and reagents</title>
+        <p>Gallic acid, quercetin, caffeic acid, rutin, and naringin hydrate were purchased from Geochem World (Mumbai, India). Reagents Include sodium nitrate (NaNO<sub>2</sub>), and aluminum chloride anhydrous (AlCl<sub>3</sub>) from Alpha Chemika (Mumbai, India). Sodium hydroxide pellets (NaOH) were supplied by Loba Chemie, (Milan, Italy), and the Folin-Ciocalteu reagent was purchased from Merck (Darmstadt, Germany). The solvents ethanol, methanol, ethyl acetate, dichloromethane, and <italic>n</italic>-hexane were purchased from Carlo Erba Reagents (Milan, Italy), and chloroform from Alpha Chemika (Mumbai, India). All reagents are of analytical reagent grade.</p>
+      </sec>
+      <sec sec-type="﻿Equipment and instruments" id="SECID0EMMAC">
+        <title>﻿Equipment and instruments</title>
+        <p>Digital balances (ADAM equipment PGW 453i, P.R China) were used for weighing purposes before and after the extraction of ginger different extracts. Buchi Rotavapor R-300 (Flawil, Switzerland) was used for both methods; maceration, and Soxhlet extraction methods. UV-visible spectrophotometer UV-1800 (Shimadzu, Japan) was used for the determination of absorbance, HPLC/UV, Stirrer, Sonicator, as well as water bath (Thermo Scientific) for the determination of <abbrev xlink:title="Total phenol content" id="ABBRID0ESMAC">TPC</abbrev>, and SYKAM.</p>
+      </sec>
+      <sec sec-type="﻿Preparation of plant extracts" id="SECID0EWMAC">
+        <title>﻿Preparation of plant extracts</title>
+        <p>Fresh <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> were washed thoroughly to remove any trace amount of soil, then cut into pieces before grinding it in a blender. After that, stored in the refrigerator at -4 °C until required for extraction. The crude powdered ginger extract was bought from a local herbalist for the further extraction process. In this study, we use two methods for the extraction which are maceration and Soxhlet extraction methods using seven different solvents (ethanol, methanol, ethyl acetate, water, chloroform, dichloromethane, and <italic>n</italic>-hexane). After obtaining the extracts, the resulting solution was concentrated using a rotary evaporator (rota-vap) under the required conditions for each solvent at a certain vacuum pressure and temperature. Finally, the obtained crude extract was dried, weighed, and stored at -4 °C until use.</p>
+      </sec>
+      <sec sec-type="methods" id="SECID0EJNAC">
+        <title>﻿Extraction methods</title>
+        <p>It’s well known that extraction is the primary step for the separation of the required natural extracts from raw materials. The plant extraction method is to prepare the rhizome of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> different extracts and different crude extracts of ginger using the Soxhlet and maceration extraction methods. In brief, the maceration extraction method was conducted by weighing 100 g and then soaked in 1 L of each solvent separately (ethanol, methanol, ethyl acetate, water, chloroform, dichloromethane, and <italic>n</italic>-hexane) in a container covered with aluminum foil for 72 hours with occasional shaking at room temperature (RT) in a dark condition. After that, the whole mixture was filtered in a conical flask and vaporized in a rota-vap, then dried and weighed for the final sample preparation (<xref ref-type="bibr" rid="B2">Abubakar and Haque 2020</xref>).</p>
+        <p>Soxhlet extraction method which is considered a high-efficiency automatic continuous extraction technology that takes less time and uses less solvent than other methods (<xref ref-type="bibr" rid="B28">Zhang et al. 2018</xref>). In brief, 40 g of fresh rhizome of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> was placed into the thimble and 200 mL (1:5) of the solvent to be used for the extraction was placed in the round bottom flask before fixing the thimble into the Soxhlet apparatus, then the heat is applied depending on the solvent extract. The temperature was adjusted to 90 °C for 9 hours of extraction for the solvents with agitation utilizing the magnetic stirrer at 400 rounds per minute (<abbrev xlink:title="rounds per minute" id="ABBRID0EROAC">rpm</abbrev>). Lastly, the extraction is collected in the round bottom flask and applied into the rota-vap to remove any remaining solvent from the extraction. The same protocol was performed for the crude ginger extract with 30 g of crude ginger extract and 150 mL of solvents (1:5).</p>
+      </sec>
+      <sec sec-type="methods" id="SECID0EVOAC">
+        <title>﻿Optimization of the extraction methods</title>
+        <p>Two techniques, Maceration (<abbrev xlink:title="maceration" id="ABBRID0E2OAC">MAC</abbrev>) and Soxhlet (<abbrev xlink:title="Soxhlet" id="ABBRID0E6OAC">SOX</abbrev>) apparatus were utilized to extract the active ingredients from fresh and powdered <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> utilizing seven solvents including (ethanol, methanol, water, ethyl acetate, chloroform, dichloromethane, and <italic>n</italic>-hexane). Therefore, to select the best extraction yield of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> using different solvents, the following equation was used:</p>
+        <p>% Extractive Value of Solvent = (Weight of the extract / Weigh of the sample) × 100</p>
+      </sec>
+      <sec sec-type="﻿Determination of total phenolic content" id="SECID0E3PAC">
+        <title>﻿Determination of total phenolic content</title>
+        <p>Total phenol content (<abbrev xlink:title="Total phenol content" id="ABBRID0EDAAE">TPC</abbrev>) was measured using the Folin-Ciocalteu method by Wolfe et al. First, a dilution for each plant extract was done (10 mg/mL) with its corresponding solvent. Then, 4 mL of 7.5% sodium carbonate was added, mixed for 15 seconds in a vortex, and allowed to develop its blue color in the water bath at 40 °C for 30 minutes. Finally, calorimetric analysis at 765 nm was used to determine the phenolic concentration. The <abbrev xlink:title="Total phenol content" id="ABBRID0EHAAE">TPC</abbrev> was expressed as a gallic acid equivalent (<abbrev xlink:title="gallic acid equivalent" id="ABBRID0ELAAE">GAE</abbrev>) (mg/g) using equation based on the calibration curve.</p>
+      </sec>
+      <sec sec-type="﻿Determination of total flavonoid content" id="SECID0EPAAE">
+        <title>﻿Determination of total flavonoid content</title>
+        <p>The amount of total flavonoids was determined using the Saima et al. method. In brief, 10 mL volumetric flask, 0.1 mg/mL plant material extracts from each plant were diluted with 4 mL of water. Each volumetric flask was first filled with a 5% NaNO<sub>2</sub> solution of 0.3 mL for five minutes, followed by 10% AlCl<sub>3</sub> (w/w) for six minutes. Next, the addition of 2 mL of NaOH (1.0 M) to the volumetric flask and 2.4 mL of distilled water (<abbrev xlink:title="distilled water" id="ABBRID0EZAAE">DW</abbrev>) was followed, then thoroughly mixed in the reaction flask. At 430 nm, the reaction mixture’s absorbance was measured. The results were calculated in mg quercetin/g dry weight (<xref ref-type="bibr" rid="B10">Ghasemzadeh et al. 2010</xref>).</p>
+      </sec>
+      <sec sec-type="﻿HPLC analysis" id="SECID0EBBAE">
+        <title>﻿HPLC analysis</title>
+        <sec sec-type="﻿HPLC chromatographic system and conditions" id="SECID0EFBAE">
+          <title>﻿<italic>HPLC chromatographic system and conditions</italic></title>
+          <p>The HPLC analysis was done using the procedure established by Xue et al. with some modifications. HPLC analysis of ginger different extracts, along with reference compounds was performed using a gradient HPLC system named; Prominence-i LC-2030C plus HPLC system consisting of a solvent delivery system pump, DGU-20A degasser, SIL- 20A auto-sampler, UV-VIS Plus detector and a CBM-20A communication bus module (All from Shimadzu, Kyoto, Japan).</p>
+          <p>The signals were captured using LC-solution version 1.25 (2009–2010) workstation (Shimadzu, Japan) operating under Microsoft Windows XP, and the software used was Chrom Quest software 4.2.34. Chromatographic separation was achieved on EC HPLC column (analytical), NUCLEODUR 100-5 C18 ec, 5 µm, 250 mm × 4.6 mm (MACHEREY-NAGEL, Germany) column at 40 °C using an optimized mobile phase consisting of methanol as mobile phase A, and 0.2% formic acid aqueous solution as mobile phase B and using the gradient method for elution. The column temperature was maintained at 40 °C, the injected volume was 4 μL, and the flow rate was 1.0 mL/min. HPLC ultraviolet detector was used for detection using the wavelength of 283 nm and an automatic sampler.</p>
+        </sec>
+        <sec sec-type="﻿Standard solution preparation" id="SECID0ENBAE">
+          <title>﻿<italic>Standard solution preparation</italic></title>
+          <p>A 15.0 mg of each standard (gallic acid, caffeic acid, naringin, rutin, and quercetin) was weighed using an electronic analytical balance, dissolved in methanol in a 25 mL volumetric flask, and stored at 4 °C for later use. Furthermore, the standards solution was diluted to different concentrations to produce standard curves ((gallic acid (0.05, 0.1, 0.5, 1, 5, 10, 25, 50, 100, 200, and 400 µg/mL)), caffeic acid (0.05, 0.1, 0.5, 1, 5, 10, 25, 50, 100, 200, and 400 µg/mL)), naringin (0.05, 0.1, 0.5, 1, 5, 10, 25, 50, 100, 200, and 400 µg/mL)), rutin (1, 5, 10, 25, 50, and 100 µg/mL)), and quercetin (0.05, 0.1, 0.5, 1, 5, 10, 25, 50, 100, 200, and 400 µg/mL))). The detection was carried out under the same chromatographic conditions as previously described.</p>
+        </sec>
+        <sec sec-type="﻿Sample solution preparation" id="SECID0EUBAE">
+          <title>﻿<italic>Sample solution preparation</italic></title>
+          <p>20.0 mg of each extract (maceration or Soxhlet) was weighed using an electronic analytical balance, dissolved in methanol in a 10 mL volumetric flask, sonicated, filtered using a syringe filter (0.2 µm), and then injected into the HPLC system. It was stored at 4 °C in the refrigerator for not more than two days.</p>
+        </sec>
+      </sec>
+      <sec sec-type="﻿Cytotoxicity assay" id="SECID0E2BAE">
+        <title>﻿Cytotoxicity assay</title>
+        <sec sec-type="﻿Cell culture" id="SECID0E6BAE">
+          <title>﻿<italic>Cell culture</italic></title>
+          <p>The cell line used in our research is HT-29 (HTB-38) colorectal adenocarcinoma; which was obtained from the American Type Culture Collection (ATCC; USA) and preserved according to the instructions of the ATCC.</p>
+        </sec>
+        <sec sec-type="﻿MTT cell proliferation assay antiproliferative" id="SECID0EGCAE">
+          <title>﻿<italic>MTT cell proliferation assay antiproliferative</italic></title>
+          <p>This colorimetric test, following Mossman 1983 method with modifications, is based on the reduction of 3-(4, 5- Dimethylthiazol-2-yl)-2, 5-diphenyl tetrazolium bromide (<abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0EOCAE">MTT</abbrev>) dye, a yellow tetrazole, to purple formazan in living viable cells, a process that occurs in the mitochondria of viable cells only and not is the cells targeted by certain treatments or drugs proposed to terminate cancer cells.</p>
+          <p>Part of the trypsinized cells were counted to be used for <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0EUCAE">MTT</abbrev> assay using an automated cell counter (QuadCount, Accuris Instruments, USA). Trypan blue dye was used to stain a sample of a known volume of the suspended cells using a 1:1 ratio before being counted using the automated counter.</p>
+          <p>In summary, 5000 cells/100 µL were seeded into each well of a coated flat bottom 96-well microplate and incubated for 24 hours to allow full adherence of cells to the surface. Later, gradual incremental concentrations of the 28 previously prepared fresh and powdered ginger extracts prepared from the main stock (2000µg/ 1 mL) were added to each well with varying concentrations (200, 100, and 50) µg/mL.</p>
+          <p>Cells were treated with 200 µL of each ginger extract in triplicates. After 48 hours of incubation, 20 µL of <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0E2CAE">MTT</abbrev> reagent (Genochem World, Spain) was added to each well and the plate was incubated at 37 °C for 4 hours. <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0E6CAE">MTT</abbrev> concentration was prepared by dissolving 5mg <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0EDDAE">MTT</abbrev> powder in 1 mL PBS. At last, media and <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0EHDAE">MTT</abbrev> were aspirated and discarded, and 150 µL DMSO was added to each well in order to dissolve the formed formazan crystals. The absorbance of the dissolved crystals in DMSO was recorded 60 minutes later at 590 nm wavelength using a 96-well microplate reader. As blank, triplicate wells without cells neither any treatments were set. As a control, triplicate wells seeded with cells were treated with complete growth media and 0.5% DMSO, which is the same DMSO concentration used in ginger extracts-treated wells. <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0ELDAE">MTT</abbrev> cell proliferation assay results were analyzed using Microsoft Excel to obtain what so-called “Inhibitory concentration (IC<sub>50</sub>)” which is the drug concentration value at which 50% of cells are viable after drug treatment when compared to non-treated control cells. First, the average of the absorbance readings of the blank wells was subtracted from the average of the absorbance readings relevant to each concentration. Survival of cells at each point of concentration was calculated by dividing the average of the absorbance for drug-treated wells by the average of the absorbance of the control wells, multiplied by 100%. The concentrations vs. Survival % values were plotted using Microsoft Excel, and the IC<sub>50</sub> value is the concentration at which 50% of cells are viable.</p>
+        </sec>
+      </sec>
+    </sec>
+    <sec sec-type="﻿Results and discussion" id="SECID0ETDAE">
+      <title>﻿Results and discussion</title>
+      <sec sec-type="﻿Optimization of the extraction" id="SECID0EXDAE">
+        <title>﻿Optimization of the extraction</title>
+        <p>In the experiment, we investigated the ideal 9 hours of extraction in <abbrev xlink:title="Soxhlet" id="ABBRID0E4DAE">SOX</abbrev> apparatus, the extraction of active substances from ginger was higher than <abbrev xlink:title="maceration" id="ABBRID0EBEAE">MAC</abbrev> for 72 hours for both fresh and powdered ginger. Additionally, <abbrev xlink:title="Soxhlet" id="ABBRID0EFEAE">SOX</abbrev> extraction time is shorter than the <abbrev xlink:title="maceration" id="ABBRID0EJEAE">MAC</abbrev> technique which gives us a positive response in reducing the time consumption in the preparation process. The benefit of this extraction technique is to shorten the extraction time and achieve high active ingredients (Figs <xref ref-type="fig" rid="F2">2</xref>, <xref ref-type="fig" rid="F3">3</xref>).</p>
+        <fig id="F2" position="float" orientation="portrait">
+          <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure2</object-id>
+          <object-id content-type="arpha">8ED4DEBF-2200-5DAC-A05E-C6E146D3E285</object-id>
+          <label>Figure 2.</label>
+          <caption>
+            <p>% Yield of extracts obtained from fresh ginger rhizome using different solvents and methods of extraction, G1: Maceration, G2: Soxhlet.</p>
+          </caption>
+          <graphic xlink:href="pharmacia-70-e103936-g002.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915149.jpg">
+            <uri content-type="original_file">https://binary.pensoft.net/fig/915149</uri>
+          </graphic>
+        </fig>
+        <fig id="F3" position="float" orientation="portrait">
+          <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure3</object-id>
+          <object-id content-type="arpha">F15617EA-AD63-5AB2-BC16-3B165231BBE5</object-id>
+          <label>Figure 3.</label>
+          <caption>
+            <p>% Yield of extracts obtained from ginger powder using different solvents and methods of extraction, G1: Maceration, G2: Soxhlet.</p>
+          </caption>
+          <graphic xlink:href="pharmacia-70-e103936-g003.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915150.jpg">
+            <uri content-type="original_file">https://binary.pensoft.net/fig/915150</uri>
+          </graphic>
+        </fig>
+        <p>According to the results, the Soxhlet method is the best technique for isolating active ingredients from fresh ginger rhizomes and ginger powder extract by using different solvents. In addition, the results of fresh ginger shown in Fig. <xref ref-type="fig" rid="F2">2</xref> for the <abbrev xlink:title="maceration" id="ABBRID0ETFAE">MAC</abbrev> method in the ethanolic extract is low compared to the <abbrev xlink:title="Soxhlet" id="ABBRID0EXFAE">SOX</abbrev> method, and other shows some conflicting results, this could be an indication of the presence of water molecules in fresh ginger so this factor could affect on the extraction yield of the active substance in ginger. For instance, dichloromethane, chloroform, and <italic>n</italic>-hexane reveal significant variations, as demonstrated in Fig. <xref ref-type="fig" rid="F2">2</xref>, with <abbrev xlink:title="maceration" id="ABBRID0EBGAE">MAC</abbrev> yielding more than <abbrev xlink:title="Soxhlet" id="ABBRID0EFGAE">SOX</abbrev>.</p>
+        <p>The results in powdered ginger extract in Fig. <xref ref-type="fig" rid="F3">3</xref> show that the maceration method exhibits minimal extraction of the active ingredient, except for dichloromethane solvent the results are in the range of 3.3 in <abbrev xlink:title="maceration" id="ABBRID0EPGAE">MAC</abbrev> and 3.2 in <abbrev xlink:title="Soxhlet" id="ABBRID0ETGAE">SOX</abbrev>. In this study, we used both types of ginger fresh and powdered, the high active components are achieved in powdered ginger rather than fresh ginger.</p>
+        <p>According to the results in Table <xref ref-type="table" rid="T1">1</xref>, <abbrev xlink:title="Soxhlet" id="ABBRID0E4GAE">SOX</abbrev> shows the best extraction technique rather than <abbrev xlink:title="maceration" id="ABBRID0EBHAE">MAC</abbrev> when compared with the time consumption. Moreover, the privilege of the usage of <abbrev xlink:title="Soxhlet" id="ABBRID0EFHAE">SOX</abbrev> apparatus is that it offers the best extraction yield for both types of fresh and powder ginger according to the result obtained.</p>
+        <table-wrap id="T1" position="float" orientation="portrait">
+          <label>Table 1.</label>
+          <caption>
+            <p>The extraction yield (%) for different solvents in fresh and powdered <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> extracts. The extraction yield of each solvent was obtained. <abbrev xlink:title="maceration" id="ABBRID0E4HAE">MAC</abbrev>: maceration, <abbrev xlink:title="Soxhlet" id="ABBRID0EBIAE">SOX</abbrev>: Soxhlet.</p>
+          </caption>
+          <table id="TID0ENOAG" rules="all">
+            <tbody>
+              <tr>
+                <th rowspan="2" colspan="1">Solvent</th>
+                <th rowspan="1" colspan="2"><abbrev xlink:title="maceration" id="ABBRID0ERIAE">MAC</abbrev> (extraction yield %)</th>
+                <th rowspan="1" colspan="2"><abbrev xlink:title="Soxhlet" id="ABBRID0EZIAE">SOX</abbrev> (extraction yield %)</th>
+              </tr>
+              <tr>
+                <th rowspan="1" colspan="1">Fresh extract of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic></th>
+                <th rowspan="1" colspan="1">Powdered extract of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic></th>
+                <th rowspan="1" colspan="1">Fresh extract of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic></th>
+                <th rowspan="1" colspan="1">Powdered extract of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic></th>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethanol</td>
+                <td rowspan="1" colspan="1">2.4</td>
+                <td rowspan="1" colspan="1">3.6</td>
+                <td rowspan="1" colspan="1">3.3</td>
+                <td rowspan="1" colspan="1">5.5</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Methanol</td>
+                <td rowspan="1" colspan="1">3.0</td>
+                <td rowspan="1" colspan="1">3.1</td>
+                <td rowspan="1" colspan="1">2.7</td>
+                <td rowspan="1" colspan="1">11.2</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">ethyl acetate</td>
+                <td rowspan="1" colspan="1">1.3</td>
+                <td rowspan="1" colspan="1">3.2</td>
+                <td rowspan="1" colspan="1">2.3</td>
+                <td rowspan="1" colspan="1">4.5</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Water</td>
+                <td rowspan="1" colspan="1">2.3</td>
+                <td rowspan="1" colspan="1">9.7</td>
+                <td rowspan="1" colspan="1">1.7</td>
+                <td rowspan="1" colspan="1">15.9</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Dichloromethane</td>
+                <td rowspan="1" colspan="1">1.7</td>
+                <td rowspan="1" colspan="1">3.3</td>
+                <td rowspan="1" colspan="1">0.5</td>
+                <td rowspan="1" colspan="1">3.2</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Chloroform</td>
+                <td rowspan="1" colspan="1">2.7</td>
+                <td rowspan="1" colspan="1">4.4</td>
+                <td rowspan="1" colspan="1">0.4</td>
+                <td rowspan="1" colspan="1">5.8</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1"><italic>n</italic>-hexane</td>
+                <td rowspan="1" colspan="1">2.4</td>
+                <td rowspan="1" colspan="1">2.6</td>
+                <td rowspan="1" colspan="1">0.3</td>
+                <td rowspan="1" colspan="1">4.0</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+        <p>According to Arawande et al., solvents are a measure of the potential extractive rate that could be obtained from a given sample; high extractive solvents are estimated to be effective in extracting bioactive compounds, while low extractive solvent results are estimated to have less impact on the identification of various bioactive compounds.</p>
+        <p>As a result, we have used seven solvents for the two types of ginger rhizome; fresh and powdered. Additionally, we used two extraction techniques (<abbrev xlink:title="maceration" id="ABBRID0EMOAE">MAC</abbrev> and <abbrev xlink:title="Soxhlet" id="ABBRID0EQOAE">SOX</abbrev>), each of which has a unique extractive value. As demonstrated in Tables <xref ref-type="table" rid="T1">1</xref>, <xref ref-type="table" rid="T2">2</xref>, we can conclude from this experiment that <abbrev xlink:title="Soxhlet" id="ABBRID0E3OAE">SOX</abbrev> delivers the greatest outcome for ginger extraction for both types.</p>
+        <table-wrap id="T2" position="float" orientation="portrait">
+          <label>Table 2.</label>
+          <caption>
+            <p>Determination of total phenolic content (<abbrev xlink:title="Total phenol content" id="ABBRID0EJPAE">TPC</abbrev>) mg/g for fresh and powdered ginger extracts using two methods maceration: <abbrev xlink:title="maceration" id="ABBRID0ENPAE">MAC</abbrev> and Soxhlet: <abbrev xlink:title="Soxhlet" id="ABBRID0ERPAE">SOX</abbrev>. <abbrev xlink:title="Total phenol content" id="ABBRID0EVPAE">TPC</abbrev> was expressed as a gallic acid equivalent: <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EZPAE">GAE</abbrev> (mg/g).</p>
+          </caption>
+          <table id="TID0EAWAG" rules="all">
+            <tbody>
+              <tr>
+                <th rowspan="2" colspan="1">Solvent</th>
+                <th rowspan="1" colspan="2"><abbrev xlink:title="Total phenol content" id="ABBRID0EJQAE">TPC</abbrev> using <abbrev xlink:title="maceration" id="ABBRID0ENQAE">MAC</abbrev> (mg/g)</th>
+                <th rowspan="1" colspan="2"><abbrev xlink:title="Total phenol content" id="ABBRID0EVQAE">TPC</abbrev> using <abbrev xlink:title="Soxhlet" id="ABBRID0EZQAE">SOX</abbrev> (mg/g)</th>
+              </tr>
+              <tr>
+                <th rowspan="1" colspan="1">Fresh ginger</th>
+                <th rowspan="1" colspan="1">Powdered ginger</th>
+                <th rowspan="1" colspan="1">Fresh ginger</th>
+                <th rowspan="1" colspan="1">Powdered ginger</th>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethanol</td>
+                <td rowspan="1" colspan="1">42.08</td>
+                <td rowspan="1" colspan="1">142.91</td>
+                <td rowspan="1" colspan="1">40.41</td>
+                <td rowspan="1" colspan="1">96.67</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Methanol</td>
+                <td rowspan="1" colspan="1">71.25</td>
+                <td rowspan="1" colspan="1">110.41</td>
+                <td rowspan="1" colspan="1">128.3</td>
+                <td rowspan="1" colspan="1">99.58</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Water</td>
+                <td rowspan="1" colspan="1">37.91</td>
+                <td rowspan="1" colspan="1">25.0</td>
+                <td rowspan="1" colspan="1">20.0</td>
+                <td rowspan="1" colspan="1">22.5</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethyl acetate</td>
+                <td rowspan="1" colspan="1">252.08</td>
+                <td rowspan="1" colspan="1">60.41</td>
+                <td rowspan="1" colspan="1">131.6</td>
+                <td rowspan="1" colspan="1">110.83</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Chloroform</td>
+                <td rowspan="1" colspan="1">37.5</td>
+                <td rowspan="1" colspan="1">41.66</td>
+                <td rowspan="1" colspan="1">73.33</td>
+                <td rowspan="1" colspan="1">11.67</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Dichloromethane</td>
+                <td rowspan="1" colspan="1">80.83</td>
+                <td rowspan="1" colspan="1">35.0</td>
+                <td rowspan="1" colspan="1">69.16</td>
+                <td rowspan="1" colspan="1">46.67</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1"><italic>n</italic>-hexane</td>
+                <td rowspan="1" colspan="1">103.6</td>
+                <td rowspan="1" colspan="1">50.83</td>
+                <td rowspan="1" colspan="1">69.17</td>
+                <td rowspan="1" colspan="1">90.0</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+        <p>Comparison research of extraction yield by different extraction methods by Nourbakhsh Amiria et al., including <abbrev xlink:title="maceration" id="ABBRID0E6UAE">MAC</abbrev>, <abbrev xlink:title="Soxhlet" id="ABBRID0EDVAE">SOX</abbrev>, subcritical water extraction (<abbrev xlink:title="subcritical water extraction" id="ABBRID0EHVAE">SWE</abbrev>), and further methods were utilized. The best yield was in <abbrev xlink:title="Soxhlet" id="ABBRID0ELVAE">SOX</abbrev> than <abbrev xlink:title="maceration" id="ABBRID0EPVAE">MAC</abbrev>, and the operation time was 8 hours instead of 14 hours for the <abbrev xlink:title="maceration" id="ABBRID0ETVAE">MAC</abbrev> method. In this study, a greater extraction yield for fresh ginger was obtained in methanol than chloroform in <abbrev xlink:title="maceration" id="ABBRID0EXVAE">MAC</abbrev>, while in <abbrev xlink:title="Soxhlet" id="ABBRID0E2VAE">SOX</abbrev> the highest yield was developed in ethanol followed by methanol (Table <xref ref-type="table" rid="T1">1</xref>). For powdered ginger in the <abbrev xlink:title="maceration" id="ABBRID0EDWAE">MAC</abbrev> technique, the best result was shown in water followed by chloroform, as well as in the <abbrev xlink:title="Soxhlet" id="ABBRID0EHWAE">SOX</abbrev> technique also water then methanol (Table <xref ref-type="table" rid="T2">2</xref>), respectively.</p>
+      </sec>
+      <sec sec-type="﻿Determination of total phenolic content (TPC)" id="SECID0EPWAE">
+        <title>﻿Determination of total phenolic content (TPC)</title>
+        <p>Phenolics have been acknowledged as a necessary component of a daily diet. In addition, their antioxidant properties because of their useful capacity to improve health (<xref ref-type="bibr" rid="B24">Tanweer et al. 2020</xref>). The calibration curve of gallic acid was constructed by mixing 500 mg in 50 mL of methanol as a stock solution with a concentration of 10 mg/mL, The stock solution was serially diluted (25 to 250 mg/mL). Based on the calibration curve, <abbrev xlink:title="Total phenol content" id="ABBRID0EZWAE">TPC</abbrev> was expressed as a gallic acid equivalent (<abbrev xlink:title="gallic acid equivalent" id="ABBRID0E4WAE">GAE</abbrev>) (mg/g) using the following equation y = 0.0026x + 0.0317, R<sup>2</sup> = 0.9974, where Y is the absorbance and X axis is the concentration.</p>
+        <p>In each working test tube, 0.15 mL of plant solution was mixed with 5 mL Folin-Ciocalteu 10% reagent diluted with <abbrev xlink:title="distilled water" id="ABBRID0EFXAE">DW</abbrev> 1:10 v/v, and 4 mL of 7.5% sodium carbonate for 15 seconds in a vortex mixer, in the water bath at 40 °C for 30 minutes until color turns to blue. Then, the phenolic contents were determined calorimetrically at 765 nm. <abbrev xlink:title="Total phenol content" id="ABBRID0EJXAE">TPC</abbrev> for each extract was determined as <abbrev xlink:title="gallic acid equivalent" id="ABBRID0ENXAE">GAE</abbrev> according to the linear regression equation obtained from the calibration curve of standard gallic acid.</p>
+        <p>Based on the research that has been done, the highest <abbrev xlink:title="Total phenol content" id="ABBRID0ETXAE">TPC</abbrev> for both types of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> fresh and powdered extraction are shown in Table <xref ref-type="table" rid="T2">2</xref>, where by <abbrev xlink:title="maceration" id="ABBRID0EGYAE">MAC</abbrev> starting from the fresh ginger was ethyl acetate, followed by <italic>n</italic>-hexane. As a result, in powdered ginger the highest phenolic content was found in ethanol, followed by methanol. Moreover, the highest <abbrev xlink:title="Total phenol content" id="ABBRID0EMYAE">TPC</abbrev> by <abbrev xlink:title="Soxhlet" id="ABBRID0EQYAE">SOX</abbrev> beginning with the fresh ginger was ethyl acetate followed by methanol. In addition, in powdered ginger the highest <abbrev xlink:title="Total phenol content" id="ABBRID0EUYAE">TPC</abbrev> was found in ethyl acetate-tracked methanol.</p>
+        <p>The findings of the current investigation are shown in Table <xref ref-type="table" rid="T2">2</xref>. In fresh ginger the content varied within the range of 20 to 252.08 mg of <abbrev xlink:title="gallic acid equivalent" id="ABBRID0E5YAE">GAE</abbrev> values in the <abbrev xlink:title="maceration" id="ABBRID0ECZAE">MAC</abbrev> and <abbrev xlink:title="Soxhlet" id="ABBRID0EGZAE">SOX</abbrev> method, the highest <abbrev xlink:title="Total phenol content" id="ABBRID0EKZAE">TPC</abbrev> was found in ethyl acetate for the <abbrev xlink:title="maceration" id="ABBRID0EOZAE">MAC</abbrev> and <abbrev xlink:title="Soxhlet" id="ABBRID0ESZAE">SOX</abbrev> were 252.08 and 131.6 mg/g in mean <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EWZAE">GAE</abbrev> values. Followed by <italic>n</italic>-hexane in the <abbrev xlink:title="maceration" id="ABBRID0E3ZAE">MAC</abbrev> technique where the value was 103.6 mg/g.</p>
+        <p>On the other hand, Ezez and Tefera studied a comparison result of solvents used to extract the ginger rhizome. In addition, the outcomes show that the high polarity solvents yielded extracts with the largest concentration of phenolic compounds, while methanol extract demonstrated a stronger ability to extract phenolic compounds from the ginger rhizome.</p>
+        <p>In the research work, a new trend was discovered, which indicates that fresh ginger has the second-highest <abbrev xlink:title="Total phenol content" id="ABBRID0ED1AE">TPC</abbrev> for low-polarity <italic>n</italic>-hexane. In the <abbrev xlink:title="Soxhlet" id="ABBRID0EJ1AE">SOX</abbrev> technique, the second-highest phenolic content was in methanol the mean <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EN1AE">GAE</abbrev> values were 128.3 mg/g, respectively. Table <xref ref-type="table" rid="T3">3</xref> lists more results.</p>
+        <table-wrap id="T3" position="float" orientation="portrait">
+          <label>Table 3.</label>
+          <caption>
+            <p>Determination of total flavonoid content (<abbrev xlink:title="total flavonoid content" id="ABBRID0E51AE">TFC</abbrev>) mg/g for fresh and powdered ginger using two methods maceration: <abbrev xlink:title="maceration" id="ABBRID0EC2AE">MAC</abbrev> and Soxhlet: <abbrev xlink:title="Soxhlet" id="ABBRID0EG2AE">SOX</abbrev>. <abbrev xlink:title="total flavonoid content" id="ABBRID0EK2AE">TFC</abbrev> was expressed as a mg quercetin/g.</p>
+          </caption>
+          <table id="TID0EL4AG" rules="all">
+            <tbody>
+              <tr>
+                <th rowspan="2" colspan="1">Solvent</th>
+                <th rowspan="1" colspan="2"><abbrev xlink:title="total flavonoid content" id="ABBRID0E12AE">TFC</abbrev> using <abbrev xlink:title="maceration" id="ABBRID0E52AE">MAC</abbrev> (mg/g)</th>
+                <th rowspan="1" colspan="2"><abbrev xlink:title="total flavonoid content" id="ABBRID0EG3AE">TFC</abbrev> using <abbrev xlink:title="Soxhlet" id="ABBRID0EK3AE">SOX</abbrev> (mg/g)</th>
+              </tr>
+              <tr>
+                <th rowspan="1" colspan="1">Fresh ginger</th>
+                <th rowspan="1" colspan="1">Powdered ginger</th>
+                <th rowspan="1" colspan="1">Fresh ginger</th>
+                <th rowspan="1" colspan="1">Powdered ginger</th>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethanol</td>
+                <td rowspan="1" colspan="1">42.2</td>
+                <td rowspan="1" colspan="1">700</td>
+                <td rowspan="1" colspan="1">100.0</td>
+                <td rowspan="1" colspan="1">513.3</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Methanol</td>
+                <td rowspan="1" colspan="1">96.67</td>
+                <td rowspan="1" colspan="1">440</td>
+                <td rowspan="1" colspan="1">52.2</td>
+                <td rowspan="1" colspan="1">296.67</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Water</td>
+                <td rowspan="1" colspan="1">26.67</td>
+                <td rowspan="1" colspan="1">30</td>
+                <td rowspan="1" colspan="1">10.0</td>
+                <td rowspan="1" colspan="1">25.67</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethyl acetate</td>
+                <td rowspan="1" colspan="1">507.78</td>
+                <td rowspan="1" colspan="1">504.4</td>
+                <td rowspan="1" colspan="1">406.67</td>
+                <td rowspan="1" colspan="1">546.67</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Chloroform</td>
+                <td rowspan="1" colspan="1">398.89</td>
+                <td rowspan="1" colspan="1">153.3</td>
+                <td rowspan="1" colspan="1">194.4</td>
+                <td rowspan="1" colspan="1">512.2</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Dichloromethane</td>
+                <td rowspan="1" colspan="1">530.0</td>
+                <td rowspan="1" colspan="1">164.4</td>
+                <td rowspan="1" colspan="1">227.78</td>
+                <td rowspan="1" colspan="1">530</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1"><italic>n</italic>-hexane</td>
+                <td rowspan="1" colspan="1">428.89</td>
+                <td rowspan="1" colspan="1">496.6</td>
+                <td rowspan="1" colspan="1">174.4</td>
+                <td rowspan="1" colspan="1">451.1</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+        <p>In powdered ginger among the solvents used, the highest <abbrev xlink:title="Total phenol content" id="ABBRID0ERAAG">TPC</abbrev> was found in ethanol using the <abbrev xlink:title="maceration" id="ABBRID0EVAAG">MAC</abbrev> technique, with a value of 142.91 mg/g. Additionally, for the <abbrev xlink:title="Soxhlet" id="ABBRID0EZAAG">SOX</abbrev> technique, the highest <abbrev xlink:title="Total phenol content" id="ABBRID0E4AAG">TPC</abbrev> was discovered in ethyl acetate at a value of 110.83 mg/g in mean <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EBBAG">GAE</abbrev> values. Therefore, different intrinsic and extrinsic factors, including cultivars, type of soil and growing circumstances, maturation state, and harvest conditions, may be responsible for the variation in the amount of <abbrev xlink:title="Total phenol content" id="ABBRID0EFBAG">TPC</abbrev> (<xref ref-type="bibr" rid="B8">Ezez and Tefera 2021</xref>).</p>
+        <p>In Figs <xref ref-type="fig" rid="F4">4</xref>, <xref ref-type="fig" rid="F5">5 a</xref> summarized chart for the two types of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic>, <abbrev xlink:title="maceration" id="ABBRID0ECCAG">MAC</abbrev> is a higher result than <abbrev xlink:title="Soxhlet" id="ABBRID0EGCAG">SOX</abbrev> in two sources of ginger fresh and powdered with some exceptional solvents. As well as a literature review reported that the highest polarity of the selected solvent manifested a greater power to extract phenolics from ginger (<xref ref-type="bibr" rid="B8">Ezez and Tefera 2021</xref>). In this experiment, we have obtained a high value of <italic>n</italic>-hexane in fresh ginger, as we know that <italic>n</italic>-hexane has a low polarity. In addition, other literature data Eberle et al., studied two different extraction techniques <abbrev xlink:title="maceration" id="ABBRID0ESCAG">MAC</abbrev> and <abbrev xlink:title="Soxhlet" id="ABBRID0EWCAG">SOX</abbrev> using dry and fresh ginger for ethanol solvent and the result was high in <abbrev xlink:title="Soxhlet" id="ABBRID0E1CAG">SOX</abbrev> rather than <abbrev xlink:title="maceration" id="ABBRID0E5CAG">MAC</abbrev>, unlike our recent study of ethanol for fresh and powdered ginger were higher in <abbrev xlink:title="maceration" id="ABBRID0ECDAG">MAC</abbrev> with a value of 42.08 and 142.91 mg/g.</p>
+        <fig id="F4" position="float" orientation="portrait">
+          <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure4</object-id>
+          <object-id content-type="arpha">DC64D6B3-744E-55EC-AE1E-94DE09EE5A10</object-id>
+          <label>Figure 4.</label>
+          <caption>
+            <p>Total Phenol Content (<abbrev xlink:title="Total phenol content" id="ABBRID0EODAG">TPC</abbrev>) of fresh ginger in maceration and Soxhlet method for different solvents using <abbrev xlink:title="gallic acid equivalent" id="ABBRID0ESDAG">GAE</abbrev> as a mean.</p>
+          </caption>
+          <graphic xlink:href="pharmacia-70-e103936-g004.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915151.jpg">
+            <uri content-type="original_file">https://binary.pensoft.net/fig/915151</uri>
+          </graphic>
+        </fig>
+        <fig id="F5" position="float" orientation="portrait">
+          <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure5</object-id>
+          <object-id content-type="arpha">748B4D36-0258-5CD0-A947-0F636836121B</object-id>
+          <label>Figure 5.</label>
+          <caption>
+            <p>Total Phenol Content (<abbrev xlink:title="Total phenol content" id="ABBRID0EDEAG">TPC</abbrev>) of powder ginger in maceration and Soxhlet method for different solvents using <abbrev xlink:title="gallic acid equivalent" id="ABBRID0EHEAG">GAE</abbrev> as a mean.</p>
+          </caption>
+          <graphic xlink:href="pharmacia-70-e103936-g005.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915152.jpg">
+            <uri content-type="original_file">https://binary.pensoft.net/fig/915152</uri>
+          </graphic>
+        </fig>
+        <p>Polyphenolic compounds are known to have antioxidant activity, and the extracts’ activity is likely related to these compounds. This activity is thought to be mostly owing to their redox characteristics, which are significant in adsorbing and neutralizing free radicals, quenching singlet and triplet oxygen, and degrading peroxides (<xref ref-type="bibr" rid="B10">Ghasemzadeh et al. 2010</xref>). Antioxidants like polyphenols are indeed present in high concentrations in many medicinal plants. Quercetin, for example, has anticancer properties and has been demonstrated in prior research to be able to stop the growth of cancer cells (<xref ref-type="bibr" rid="B10">Ghasemzadeh et al. 2010</xref>). Gallic acid has been shown to act as a free radical scavenger, stimulate differentiation, and trigger apoptosis in leukemia, lung cancer, and colon adenocarcinoma, as well as in healthy lymphocyte cells (<xref ref-type="bibr" rid="B23">Sohi et al. 2003</xref>). Gallic acid, like quercetin, is thought to be crucial in preventing cancer development and malignant transformation. Therefore, the findings of this study demonstrated that flavonoids are significant parts of this plant, and some of its pharmacological actions could be linked to the presence of these valuable constituents. These results are supported by the high cytotoxicity activity (IC<sub>50</sub>&lt;50 µg/mL) against HT-29 colorectal adenocarcinoma obtained (Table <xref ref-type="table" rid="T9">9</xref>). These findings are in line with the literature, where Shailah et al. demonstrated that HT 29 <abbrev xlink:title="colorectal cancer" id="ABBRID0EEFAG">CRC</abbrev> cells were more susceptible to the anticancer activity of the dried ginger extract, with an IC<sub>50</sub> (455 μg/mL) significantly lower than HCT 116 cells (496 μg/mL).</p>
+      </sec>
+      <sec sec-type="﻿Determination of total flavonoid content (TFC)" id="SECID0EKFAG">
+        <title>﻿Determination of total flavonoid content (TFC)</title>
+        <p>One of the substances that fall within the category of phenolic or polyphenol compounds is flavonoid compounds. Of all polyphenols, flavonoids have undergone the greatest research. This group consists of basic structure of two aromatic rings that are connected by three carbon atoms to create an oxygenated heterocycle (<xref ref-type="bibr" rid="B15">Maulana et al. 2019</xref>).</p>
+        <p>About 800 mg of quercetin was dissolved in 100 mL of ethanol. After that, serial dilution of concentration from 15 to 700 mg/mL was applied. The UV-visible device was used to measure the absorbance at 430 nm and the calibration curve was plotted using standard quercetin. The <abbrev xlink:title="total flavonoid content" id="ABBRID0EWFAG">TFC</abbrev> of fresh and powdered ginger was calculated as mg of quercetin equivalents/mL using the following calibration curve equation y = 0.0009x + 0.023, R<sup>2</sup> = 0.9949, where Y is the absorbance and X axis is the concentration.</p>
+        <p>The flavonoid contents of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> extracts were quantified as a starting point. 1 mL of solvent extracts was diluted with 4 mL of <abbrev xlink:title="distilled water" id="ABBRID0EJGAG">DW</abbrev> and added to a 10 mL volumetric flask. 0.3 mL of 5% NaNO<sub>2</sub> solution was added for 5 minutes, followed by 10% AlCl<sub>3</sub> (w/w) for six-minute and 1.0 M NaOH (2 mL). Then, 2.4 mL of <abbrev xlink:title="distilled water" id="ABBRID0ERGAG">DW</abbrev> was added, and the absorbance of the reaction mixture was evaluated at 430 nm. By comparing the outcomes to the Quercetin standard curve, the results were given in mg quercetin/mL (<xref ref-type="bibr" rid="B10">Ghasemzadeh et al. 2010</xref>). The data were plotted as a chart scale for the two types of ginger fresh and powder in Figs <xref ref-type="fig" rid="F6">6</xref>, <xref ref-type="fig" rid="F7">7</xref>.</p>
+        <fig id="F6" position="float" orientation="portrait">
+          <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure6</object-id>
+          <object-id content-type="arpha">9F709DB1-1586-5BE2-BDAB-69F910D89E26</object-id>
+          <label>Figure 6.</label>
+          <caption>
+            <p>Total Flavonoid Content (<abbrev xlink:title="total flavonoid content" id="ABBRID0EJHAG">TFC</abbrev>) of fresh ginger in maceration and Soxhlet method for different solvents using quercetin as a mean.</p>
+          </caption>
+          <graphic xlink:href="pharmacia-70-e103936-g006.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915153.jpg">
+            <uri content-type="original_file">https://binary.pensoft.net/fig/915153</uri>
+          </graphic>
+        </fig>
+        <fig id="F7" position="float" orientation="portrait">
+          <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure7</object-id>
+          <object-id content-type="arpha">B2ACE15E-78B5-5B2B-B15A-548110784CFC</object-id>
+          <label>Figure 7.</label>
+          <caption>
+            <p>Total Flavonoid Content (<abbrev xlink:title="total flavonoid content" id="ABBRID0E1HAG">TFC</abbrev>) of powder ginger in maceration and Soxhlet methods for different solvents using quercetin as a mean.</p>
+          </caption>
+          <graphic xlink:href="pharmacia-70-e103936-g007.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915154.jpg">
+            <uri content-type="original_file">https://binary.pensoft.net/fig/915154</uri>
+          </graphic>
+        </fig>
+        <p>According to the research, <abbrev xlink:title="total flavonoid content" id="ABBRID0EFIAG">TFC</abbrev> has shown various data trends compared to <abbrev xlink:title="Total phenol content" id="ABBRID0EJIAG">TPC</abbrev>. In fresh ginger, the results were from 530 to 26.67 mg/g Quercetin in the <abbrev xlink:title="maceration" id="ABBRID0ENIAG">MAC</abbrev> method, while in <abbrev xlink:title="Soxhlet" id="ABBRID0ERIAG">SOX</abbrev> were by 406.67 to 10 mg/g, respectively. Dichloromethane and ethyl acetate had the highest <abbrev xlink:title="total flavonoid content" id="ABBRID0EVIAG">TFC</abbrev> of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> extraction in the <abbrev xlink:title="maceration" id="ABBRID0EEJAG">MAC</abbrev> technique for fresh ginger the results are explained in Table <xref ref-type="table" rid="T3">3</xref>. As well as, in <abbrev xlink:title="Soxhlet" id="ABBRID0EMJAG">SOX</abbrev> the ethyl acetate and dichloromethane had the highest content. In this work, we indicate that the content could be affected by the polarity of the solvent used as discussed in previous literature data, as shown in Table <xref ref-type="table" rid="T3">3</xref>.</p>
+        <p>When we used the <abbrev xlink:title="maceration" id="ABBRID0EWJAG">MAC</abbrev> approach, the results of ginger powder ranged from 700 to 30 mg/g Quercetin, while those obtained from the <abbrev xlink:title="Soxhlet" id="ABBRID0E1JAG">SOX</abbrev> method ranged from 546.67 to 25.67 mg/g. Ethanol in <abbrev xlink:title="maceration" id="ABBRID0E5JAG">MAC</abbrev> and ethyl acetate had the greatest levels of total flavonoid, respectively. On the other hand, ethyl acetate and dichloromethane had the greatest levels of flavonoid content in <abbrev xlink:title="Soxhlet" id="ABBRID0ECKAG">SOX</abbrev> the same result as fresh ginger. The advantages of employing the two extraction methods include learning the best method to utilize for extraction. In Table <xref ref-type="table" rid="T3">3</xref> the data are shown for the best solvents among other solvents for the <abbrev xlink:title="total flavonoid content" id="ABBRID0EKKAG">TFC</abbrev> in powdered ginger.</p>
+        <p>Ethanol results from <abbrev xlink:title="maceration" id="ABBRID0EQKAG">MAC</abbrev> and <abbrev xlink:title="Soxhlet" id="ABBRID0EUKAG">SOX</abbrev> were (700 and 513.3 mg/g), ethyl acetate (504.4 and 546.67 mg/g), and dichloromethane was (164.4 and 530 mg/g) so the <abbrev xlink:title="maceration" id="ABBRID0EYKAG">MAC</abbrev> technique had manifested a greater result in ethanol, while for ethyl acetate the results were approximately close to the range. In addition, dichloromethane shows a crucial effect on the content of flavonoids in the <abbrev xlink:title="Soxhlet" id="ABBRID0E3KAG">SOX</abbrev> technique that offers a triple-fold increase in flavonoid content than <abbrev xlink:title="maceration" id="ABBRID0EALAG">MAC</abbrev> (Figs <xref ref-type="fig" rid="F6">6</xref>, <xref ref-type="fig" rid="F7">7</xref>). Further experimental work may be needed, but in comparison with the method, both were good to find <abbrev xlink:title="total flavonoid content" id="ABBRID0EMLAG">TFC</abbrev> in plants extracted using these two solvents which also suggests a good polarity.</p>
+      </sec>
+      <sec sec-type="﻿HPLC analysis" id="SECID0EQLAG">
+        <title>﻿HPLC analysis</title>
+        <sec sec-type="﻿Calibration curves" id="SECID0EULAG">
+          <title>﻿<italic>Calibration curves</italic></title>
+          <p>By comparing retention times with standards and UV absorbance ratios after co-injection of samples and standards, it was possible to identify the five compounds present in the extracts. Using the standard calibration curves, the amounts of gallic acid, caffeic acid, naringin, rutin, and quercetin were determined. The calibration curves of gallic acid, caffeic acid, naringin, rutin, and quercetin were constructed (x-axis represents concentration while the y-axis represents peak area) with the correlation coefficients (R<sup>2</sup>) 0.9997, 0.9998, 0.9998, 0.9988 and 0.9978 for gallic acid, caffeic acid, naringin, rutin, and quercetin, respectively and regression equations; y = 12256x - 18765, y = 15381x - 14938, y = 7750.7x - 7473.5, y = 2058.2x - 1842.3, and y = 5055x - 46671 for gallic acid, caffeic acid, naringin, rutin, and quercetin, respectively.</p>
+          <p>The Linearity range, equations, correlation coefficients (R<sup>2</sup>), slope, intercept, limit of detection (<abbrev xlink:title="limit of detection" id="ABBRID0ECMAG">LOD</abbrev>), and limit of quantification (<abbrev xlink:title="limit of quantification" id="ABBRID0EGMAG">LOQ</abbrev>) for each were also recorded (Table <xref ref-type="table" rid="T4">4</xref>) which indicated that the proposed method exhibits a good sensitivity for the simultaneous quantification of the above compounds. The method of validation was carried out following the ICH’s guidelines for linearity range, <abbrev xlink:title="limit of detection" id="ABBRID0EOMAG">LOD</abbrev>, and <abbrev xlink:title="limit of quantification" id="ABBRID0ESMAG">LOQ</abbrev> (ICH 2005). Based on the standard deviation of the response (<abbrev xlink:title="standard deviation" id="ABBRID0EWMAG">SD</abbrev>) and the slope (S) of the calibration curves, the determination of <abbrev xlink:title="limit of detection" id="ABBRID0E1MAG">LOD</abbrev> and <abbrev xlink:title="limit of quantification" id="ABBRID0E5MAG">LOQ</abbrev> was performed using the following formulas: <abbrev xlink:title="limit of detection" id="ABBRID0ECNAG">LOD</abbrev>=3.3(<abbrev xlink:title="standard deviation" id="ABBRID0EGNAG">SD</abbrev>/S) and <abbrev xlink:title="limit of quantification" id="ABBRID0EKNAG">LOQ</abbrev>=10(<abbrev xlink:title="standard deviation" id="ABBRID0EONAG">SD</abbrev>/S), respectively.</p>
+          <table-wrap id="T4" position="float" orientation="portrait">
+            <label>Table 4.</label>
+            <caption>
+              <p>Linear regression data for the calibration curves of gallic acid, caffeic acid, naringin, rutin, and quercetin.</p>
+            </caption>
+            <table id="TID0E5GBG" rules="all">
+              <tbody>
+                <tr>
+                  <th rowspan="1" colspan="1">Parameters</th>
+                  <th rowspan="1" colspan="1">Gallic Acid</th>
+                  <th rowspan="1" colspan="1">Caffeic acid</th>
+                  <th rowspan="1" colspan="1">Naringin</th>
+                  <th rowspan="1" colspan="1">Rutin</th>
+                  <th rowspan="1" colspan="1">Quercetin</th>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Linearity range (µg/mL)</td>
+                  <td rowspan="1" colspan="1">0.05–400</td>
+                  <td rowspan="1" colspan="1">0.05–400</td>
+                  <td rowspan="1" colspan="1">0.05–400</td>
+                  <td rowspan="1" colspan="1">1.0–100</td>
+                  <td rowspan="1" colspan="1">0.05–400</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Regression equation</td>
+                  <td rowspan="1" colspan="1">y = 12256x - 18765</td>
+                  <td rowspan="1" colspan="1">y = 15381x - 14938</td>
+                  <td rowspan="1" colspan="1">y = 7750.7x - 7473.5</td>
+                  <td rowspan="1" colspan="1">y = 2058.2x - 1842.3</td>
+                  <td rowspan="1" colspan="1">y = 5055x - 46671</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Correlation coefficient (R<sup>2</sup>)</td>
+                  <td rowspan="1" colspan="1">0.9997</td>
+                  <td rowspan="1" colspan="1">0.9998</td>
+                  <td rowspan="1" colspan="1">0.9998</td>
+                  <td rowspan="1" colspan="1">0.9988</td>
+                  <td rowspan="1" colspan="1">0.9978</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Slope</td>
+                  <td rowspan="1" colspan="1">12256</td>
+                  <td rowspan="1" colspan="1">15381</td>
+                  <td rowspan="1" colspan="1">7750.7</td>
+                  <td rowspan="1" colspan="1">2058.2</td>
+                  <td rowspan="1" colspan="1">5055</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Intercept</td>
+                  <td rowspan="1" colspan="1">18765</td>
+                  <td rowspan="1" colspan="1">14938</td>
+                  <td rowspan="1" colspan="1">7473.5</td>
+                  <td rowspan="1" colspan="1">1842.3</td>
+                  <td rowspan="1" colspan="1">46671</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1"><abbrev xlink:title="limit of detection" id="ABBRID0EYRAG">LOD</abbrev> (µg/mL)</td>
+                  <td rowspan="1" colspan="1">0.006</td>
+                  <td rowspan="1" colspan="1">0.005</td>
+                  <td rowspan="1" colspan="1">0.009</td>
+                  <td rowspan="1" colspan="1">0.034</td>
+                  <td rowspan="1" colspan="1">0.014</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1"><abbrev xlink:title="limit of quantification" id="ABBRID0EQSAG">LOQ</abbrev> (µg/mL)</td>
+                  <td rowspan="1" colspan="1">0.018</td>
+                  <td rowspan="1" colspan="1">0.014</td>
+                  <td rowspan="1" colspan="1">0.028</td>
+                  <td rowspan="1" colspan="1">0.10</td>
+                  <td rowspan="1" colspan="1">0.043</td>
+                </tr>
+              </tbody>
+            </table>
+          </table-wrap>
+        </sec>
+        <sec sec-type="﻿HPLC analysis of selected flavonoids and phenolic compounds" id="SECID0EDTAG">
+          <title>﻿<italic>HPLC analysis of selected flavonoids and phenolic compounds</italic></title>
+          <p>For separation, the Reversed-Phase High-Performance Liquid Chromatography (<abbrev xlink:title="Reversed-Phase High-Performance Liquid Chromatography" id="ABBRID0ELTAG">RP- HPLC</abbrev>) method was employed. The separation temperature, mobile phase composition, and analytical column were the main focuses of the optimization process. The C18 analytical column produced positive results and showed good stability over a broad pH range. Consequently, we decided to use NUCLEODUR 100-5 C18 ec, 5 µm, 250 mm × 4.6 mm (MACHEREY-NAGEL, Germany). It was not feasible to separate mixed standards that eluted close to each other (close retention time); however, upon using longer columns (250 mm), the analysis time was adequate. The standards for phenolic and flavonoids produced retention times (RTs) that were consistent with the polarity of the compounds for phenolic and flavonoids (<xref ref-type="bibr" rid="B16">Mradu et al. 2012</xref>). During the analytical process, a combination of methanol and 0.2% formic acid solution was utilized as the mobile phase in gradient mode.</p>
+          <p>The stationary phase of the chromatographic column stationary phase would be harmed if the formic acid concentration was too high. As a result, the gradient elution method outlined in the work of Xue et al. was utilized to separate the target compounds using 0.2% formic acid and methanol as the mobile. The temperature was fixed at 40 °C, and the flow rate was kept constant at 1 mL/min with an injection volume of 4 µL. All the compounds were separated under these conditions in 14.5 minutes with good resolution between the peaks of the matrix and the analyte.</p>
+          <p>The temperature of the chromatographic column was varied between 25 and 45 °C as part of a temperature optimization to better understand how temperature affects the separation. As column temperature varied, it was seen that there was a difference in retention time and signal-to- noise ratio. As anticipated, retention time somewhat decreased as the temperature of the chromatographic column rose. As can be seen from the standard mixture injection in Fig. <xref ref-type="fig" rid="F8">8B</xref>, the best results were obtained at a temperature of 40 °C where the peaks were baseline separated and the signal-to-noise ratio was lower.</p>
+          <fig id="F8" position="float" orientation="portrait">
+            <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure8</object-id>
+            <object-id content-type="arpha">56D0B0E5-29F8-56B3-8B1B-B2CD0E308D95</object-id>
+            <label>Figure 8.</label>
+            <caption>
+              <p>Chromatograms of (<bold>A</bold>): blank injection, (<bold>B</bold>): standard phenolic and flavonoid compounds mixture (100 µg/mL), and (<bold>C</bold>): sample injection of fresh ginger extract using ethyl acetate solvent by <abbrev xlink:title="Soxhlet" id="ABBRID0EIUAG">SOX</abbrev> method using HPLC separation. Gallic acid, caffeic acid, naringin, rutin, and quercetin using HPLC. Peak identification based on the standard injection: Gallic acid (RT: 3.255 min); caffeic acid; (RT: 6.551 min); naringin (RT: 8.423 min); rutin (RT: 9.136 min); and quercetin (RT: 12.608 min).</p>
+            </caption>
+            <graphic xlink:href="pharmacia-70-e103936-g008.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915155.jpg">
+              <uri content-type="original_file">https://binary.pensoft.net/fig/915155</uri>
+            </graphic>
+          </fig>
+          <p>Different sample preparation techniques may be necessary depending on the plant matrix, which comes at a price in terms of money and time spent on the sample. Majors found that the majority (around 61%) of the analysis was spent on sample preparation. The straightforward sample preparation techniques used in this investigation may be significantly related to the results thus obtained.</p>
+          <p>RP-HPLC analysis of selected phenolic acid and flavonoids is present in Tables <xref ref-type="table" rid="T5">5</xref>–<xref ref-type="table" rid="T8">8</xref>. A representative chromatogram of blank injection is shown in Fig. <xref ref-type="fig" rid="F8">8A</xref>. On the other hand, a representative injection from the sample extract is also shown in Fig. <xref ref-type="fig" rid="F8">8C</xref> and thus it can be concluded that no interferences are observed indicating the selectivity of the current method. Based on the data obtained, the concentration of the common flavonoid’s quercetin was the highest in all extracts used whether using maceration or the Soxhlet method (Tables <xref ref-type="table" rid="T5">5</xref>–<xref ref-type="table" rid="T8">8</xref>).</p>
+          <table-wrap id="T5" position="float" orientation="portrait">
+            <label>Table 5.</label>
+            <caption>
+              <p>HPLC analysis of phenolic and flavonoid compounds extracted from fresh ginger by different solvents using the maceration method. Results are expressed in µg/mL.</p>
+            </caption>
+            <table id="TID0EWPBG" rules="all">
+              <tbody>
+                <tr>
+                  <th rowspan="1" colspan="1">Components</th>
+                  <th rowspan="1" colspan="1">Methanol</th>
+                  <th rowspan="1" colspan="1">Ethanol</th>
+                  <th rowspan="1" colspan="1">Ethyl acetate</th>
+                  <th rowspan="1" colspan="1">Water</th>
+                  <th rowspan="1" colspan="1">Dichloromethane</th>
+                  <th rowspan="1" colspan="1">Chloroform</th>
+                  <th rowspan="1" colspan="1"><italic>n</italic>-hexane</th>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Gallic acid</td>
+                  <td rowspan="1" colspan="1">&lt; <abbrev xlink:title="limit of detection" id="ABBRID0E3WAG">LOD</abbrev></td>
+                  <td rowspan="1" colspan="1">2.36±0.005</td>
+                  <td rowspan="1" colspan="1">1.73±0.076</td>
+                  <td rowspan="1" colspan="1">1.78±0.042</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Caffeic acid</td>
+                  <td rowspan="1" colspan="1">&lt; <abbrev xlink:title="limit of detection" id="ABBRID0EZXAG">LOD</abbrev></td>
+                  <td rowspan="1" colspan="1">0.99±0.026</td>
+                  <td rowspan="1" colspan="1">1.16±0.043</td>
+                  <td rowspan="1" colspan="1">1.08±0.012</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Naringin</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.08±0.014</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Rutin</td>
+                  <td rowspan="1" colspan="1">&lt; <abbrev xlink:title="limit of detection" id="ABBRID0EPZAG">LOD</abbrev></td>
+                  <td rowspan="1" colspan="1">1.16±0.091</td>
+                  <td rowspan="1" colspan="1">4.18±0.078</td>
+                  <td rowspan="1" colspan="1">14.52±0.032</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Quercetin</td>
+                  <td rowspan="1" colspan="1">71.15±1.22</td>
+                  <td rowspan="1" colspan="1">62.92±1.22</td>
+                  <td rowspan="1" colspan="1">9.72±0.33</td>
+                  <td rowspan="1" colspan="1">12.73±0.027</td>
+                  <td rowspan="1" colspan="1">9.84±0.003</td>
+                  <td rowspan="1" colspan="1">10.66±0.043</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+              </tbody>
+            </table>
+            <table-wrap-foot>
+              <fn>
+                <p>All analyses are the mean value of triplicate measurements ± standard deviation. ND: Not detected.</p>
+              </fn>
+            </table-wrap-foot>
+          </table-wrap>
+          <table-wrap id="T6" position="float" orientation="portrait">
+            <label>Table 6.</label>
+            <caption>
+              <p>HPLC analysis of phenolic and flavonoid compounds extracted from powder ginger by different solvents using the maceration method. Results are expressed in µg/mL.</p>
+            </caption>
+            <table id="TID0E1XBG" rules="all">
+              <tbody>
+                <tr>
+                  <th rowspan="1" colspan="1">Components</th>
+                  <th rowspan="1" colspan="1">Methanol</th>
+                  <th rowspan="1" colspan="1">Ethanol</th>
+                  <th rowspan="1" colspan="1">Ethyl acetate</th>
+                  <th rowspan="1" colspan="1">Water</th>
+                  <th rowspan="1" colspan="1">Dichloromethane</th>
+                  <th rowspan="1" colspan="1">Chloroform</th>
+                  <th rowspan="1" colspan="1"><italic>n</italic>-hexane</th>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Gallic acid</td>
+                  <td rowspan="1" colspan="1">1.64±0.76</td>
+                  <td rowspan="1" colspan="1">1.76±0.055</td>
+                  <td rowspan="1" colspan="1">1.29±0.087</td>
+                  <td rowspan="1" colspan="1">1.61±0.019</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.79±0.154</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Caffeic acid</td>
+                  <td rowspan="1" colspan="1">1.15±0.221</td>
+                  <td rowspan="1" colspan="1">1.03±0.093</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.05±0.33</td>
+                  <td rowspan="1" colspan="1">1.01±0.042</td>
+                  <td rowspan="1" colspan="1">0.99±0.032</td>
+                  <td rowspan="1" colspan="1">1.00±0.87</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Naringin</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.98±0.027</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Rutin</td>
+                  <td rowspan="1" colspan="1">1.95±0.056</td>
+                  <td rowspan="1" colspan="1">1.82±0.004</td>
+                  <td rowspan="1" colspan="1">1.06±0.076</td>
+                  <td rowspan="1" colspan="1">1.49±0.75</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.27±0.076</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Quercetin</td>
+                  <td rowspan="1" colspan="1">9.66±0.054</td>
+                  <td rowspan="1" colspan="1">9.97±0.003</td>
+                  <td rowspan="1" colspan="1">11.06±0.065</td>
+                  <td rowspan="1" colspan="1">11.96±0.10</td>
+                  <td rowspan="1" colspan="1">12.16±0.009</td>
+                  <td rowspan="1" colspan="1">11.25±0.43</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+              </tbody>
+            </table>
+            <table-wrap-foot>
+              <fn>
+                <p>All analyses are the mean value of triplicate measurements ± standard deviation. ND: Not detected.</p>
+              </fn>
+            </table-wrap-foot>
+          </table-wrap>
+          <table-wrap id="T7" position="float" orientation="portrait">
+            <label>Table 7.</label>
+            <caption>
+              <p>HPLC analysis of phenolic and flavonoid compounds extracted from fresh ginger by different solvents using the Soxhlet method. Results are expressed in µg/mL.</p>
+            </caption>
+            <table id="TID0E56BG" rules="all">
+              <tbody>
+                <tr>
+                  <th rowspan="1" colspan="1">Components</th>
+                  <th rowspan="1" colspan="1">Methanol</th>
+                  <th rowspan="1" colspan="1">Ethanol</th>
+                  <th rowspan="1" colspan="1">Ethyl acetate</th>
+                  <th rowspan="1" colspan="1">Water</th>
+                  <th rowspan="1" colspan="1">Dichloromethane</th>
+                  <th rowspan="1" colspan="1">Chloroform</th>
+                  <th rowspan="1" colspan="1"><italic>n</italic>-hexane</th>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Gallic acid</td>
+                  <td rowspan="1" colspan="1">2.02±0.087</td>
+                  <td rowspan="1" colspan="1">1.64±0.93</td>
+                  <td rowspan="1" colspan="1">3.64±0.096</td>
+                  <td rowspan="1" colspan="1">1.62±0.008</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.53±0.87</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Caffeic acid</td>
+                  <td rowspan="1" colspan="1">1.00±0.098</td>
+                  <td rowspan="1" colspan="1">0.99±0.65</td>
+                  <td rowspan="1" colspan="1">1.13±0.066</td>
+                  <td rowspan="1" colspan="1">0.92±0.054</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">0.99±0.043</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Naringin</td>
+                  <td rowspan="1" colspan="1">1.06±0.088</td>
+                  <td rowspan="1" colspan="1">1.05±0.013</td>
+                  <td rowspan="1" colspan="1">1.47±0.032</td>
+                  <td rowspan="1" colspan="1">1.06±0.11</td>
+                  <td rowspan="1" colspan="1">1.16 ± 0.96</td>
+                  <td rowspan="1" colspan="1">1.10±0.86</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Rutin</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.21±0.001</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Quercetin</td>
+                  <td rowspan="1" colspan="1">18.86±0.054</td>
+                  <td rowspan="1" colspan="1">9.59±0.051</td>
+                  <td rowspan="1" colspan="1">15.62±0.007</td>
+                  <td rowspan="1" colspan="1">10.20±0.053</td>
+                  <td rowspan="1" colspan="1">9.43 ± 0.05</td>
+                  <td rowspan="1" colspan="1">10.58±0.34</td>
+                  <td rowspan="1" colspan="1">11.53±0.65</td>
+                </tr>
+              </tbody>
+            </table>
+            <table-wrap-foot>
+              <fn>
+                <p>All analyses are the mean value of triplicate measurements ± standard deviation. ND: Not detected.</p>
+              </fn>
+            </table-wrap-foot>
+          </table-wrap>
+          <table-wrap id="T8" position="float" orientation="portrait">
+            <label>Table 8.</label>
+            <caption>
+              <p>HPLC analysis of phenolic and flavonoid compounds extracted from powder ginger by different solvents using the Soxhlet method. Results are expressed in µg/mL.</p>
+            </caption>
+            <table id="TID0EDIAI" rules="all">
+              <tbody>
+                <tr>
+                  <th rowspan="1" colspan="1">Components</th>
+                  <th rowspan="1" colspan="1">Methanol</th>
+                  <th rowspan="1" colspan="1">Ethanol</th>
+                  <th rowspan="1" colspan="1">Ethyl acetate</th>
+                  <th rowspan="1" colspan="1">Water</th>
+                  <th rowspan="1" colspan="1">Dichloromethane</th>
+                  <th rowspan="1" colspan="1">Chloroform</th>
+                  <th rowspan="1" colspan="1"><italic>n</italic>-hexane</th>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Gallic acid</td>
+                  <td rowspan="1" colspan="1">1.56 ±0.006</td>
+                  <td rowspan="1" colspan="1">1.57 ±0.054</td>
+                  <td rowspan="1" colspan="1">1.65 ± 0.76</td>
+                  <td rowspan="1" colspan="1">2.45 ± 0.028</td>
+                  <td rowspan="1" colspan="1">2.58 ± 0.006</td>
+                  <td rowspan="1" colspan="1">2.54 ± 0.032</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Caffeic acid</td>
+                  <td rowspan="1" colspan="1">1.11 ± 0.006</td>
+                  <td rowspan="1" colspan="1">1.05 ± 0.22</td>
+                  <td rowspan="1" colspan="1">0.92 ± 0.005</td>
+                  <td rowspan="1" colspan="1">1.10 ± 0.11</td>
+                  <td rowspan="1" colspan="1">1.01 ± 0.003</td>
+                  <td rowspan="1" colspan="1">1.04 ± 0.007</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Naringin</td>
+                  <td rowspan="1" colspan="1">1.22 ±0.054</td>
+                  <td rowspan="1" colspan="1">1.33 ± 0.11</td>
+                  <td rowspan="1" colspan="1">1.34 ±0.096</td>
+                  <td rowspan="1" colspan="1">1.20 ± 0.72</td>
+                  <td rowspan="1" colspan="1">1.00 ± 0.077</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">0.11 ± 0.10</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Rutin</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.21 ± 0.12</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">ND</td>
+                  <td rowspan="1" colspan="1">1.13 ± 0.15</td>
+                  <td rowspan="1" colspan="1">1.12 ± 0.043</td>
+                </tr>
+                <tr>
+                  <td rowspan="1" colspan="1">Quercetin</td>
+                  <td rowspan="1" colspan="1">9.30 ± 0.028</td>
+                  <td rowspan="1" colspan="1">10.06 ± 0.076</td>
+                  <td rowspan="1" colspan="1">9.67 ± 0.054</td>
+                  <td rowspan="1" colspan="1">11.82 ± 0.66</td>
+                  <td rowspan="1" colspan="1">9.61 ± 0.009</td>
+                  <td rowspan="1" colspan="1">9.45 ± 0.053</td>
+                  <td rowspan="1" colspan="1">15.83 ± 0.032</td>
+                </tr>
+              </tbody>
+            </table>
+            <table-wrap-foot>
+              <fn>
+                <p>All analyses are the mean value of triplicate measurements ± standard deviation. ND: Not detected.</p>
+              </fn>
+            </table-wrap-foot>
+          </table-wrap>
+          <p>Additionally, the lowest concentration among the selected compounds examined was naringin using the maceration extraction method and, in most cases, it was not detected. The lowest concentration among the selected compounds examined was rutin using Soxhlet extraction method, and in most cases, it was not detected. In brief, the HPLC analysis of the flavonoid components in fresh or powdered ginger revealed that quercetin had the highest concentration of all the extracts, whether they were made using the Soxhlet or Maceration, regardless of the type of solvent used. Quercetin was then followed by gallic acid, caffeic acid, rutin, and finally naringin. Quercetin was the highest in fresh and powder ginger extracts using the Soxhlet method compared with the other compounds.</p>
+          <p>Tables <xref ref-type="table" rid="T5">5</xref> and <xref ref-type="table" rid="T6">6</xref> showed that in all cases quercetin was the highest among all the compounds analyzed. It has been reported that depending on the subunit location and chain length, quercetin derivatives’ anticancer effectiveness varies from quercetin. Quercetin and its different derivatives had different anticancer effects than quercetin. Inserting a phenolic hydroxyl group, such as by etherification (<italic>O</italic>-alkylation), can substantially decrease cancer cell proliferation (<xref ref-type="bibr" rid="B11">Lotfi et al. 2023</xref>). In addition, several nanoparticles, including chemotherapeutic drugs like mitoxantrone (<abbrev xlink:title="mitoxantrone" id="ABBRID0EJLBG">MTX</abbrev>) and adriamycin (<abbrev xlink:title="adriamycin" id="ABBRID0ENLBG">ADR</abbrev>), were added to the surface of the quercetin. The synergistic anticancer effects of this modified quercetin may be increased while chemotherapeutic drug adverse effects and drug resistance may be decreased (<xref ref-type="bibr" rid="B20">Saha et al. 2016</xref>).</p>
+          <p>Naringin is a flavonoid that is thought to have a beneficial impact on human health as an anti-inflammatory, free radical scavenger, antioxidant, and activator of glucose metabolism. It was found to have an inhibitory impact on carcinogens and is the main flavanone in ginger. Naringin’s concentration in ginger was low, ranging from 0.11 to 1.47 µg/mL, even though little information has been acquired about it. Naringin concentration in ginger was affected whether it is powder or fresh or using maceration or Soxhlet method of extraction. Generally, fresh ginger had a higher concentration than powdered ginger.</p>
+          <p>Some of the most crucial functional elements in ginger include phenolic acids and flavonoids. As a result, we comprehensively assessed the composition and concentration of a few selected phenolic acids and flavonoids in fresh and powdered ginger different extracts. By choosing 5 standards based on their availability in our laboratory, we did an extensive examination of the potential phenolic acids and flavonoids in ginger. The extract samples also had unknown peaks, but due to their small peak areas, they were not included in the analysis of the principal phenolic acids and flavonoids. Mass spectrometry should be used in the future to ascertain the nature of this unidentified chemical.</p>
+        </sec>
+      </sec>
+      <sec sec-type="﻿MTT cell proliferation assay antiproliferative" id="SECID0EXLBG">
+        <title>MTT cell proliferation assay antiproliferative</title>
+        <p>The <abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0E4LBG">MTT</abbrev> assay is a method used to assess cellular metabolic activity which in terms to indicates cell viability, proliferation, and cytotoxicity (Fig. <xref ref-type="fig" rid="F9">9</xref>). The concentrations vs. Survival% values were plotted, and the IC<sub>50</sub> value for the 28 ginger extracts was measured. Results were summarized (Table <xref ref-type="table" rid="T9">9</xref>).</p>
+        <table-wrap id="T9" position="float" orientation="portrait">
+          <label>Table 9.</label>
+          <caption>
+            <p><abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0EUMBG">MTT</abbrev> cell proliferation assay results, % cells survival and IC<sub>50</sub> of different ginger extracts.</p>
+          </caption>
+          <table id="TID0EFRAI" rules="all">
+            <tbody>
+              <tr>
+                <td rowspan="2" colspan="1">
+                  <bold>Solvent</bold>
+                </td>
+                <td rowspan="1" colspan="3">% <bold>Survival in powdered Ginger/ <abbrev xlink:title="maceration" id="ABBRID0ELNBG">MAC</abbrev> different concentrations</bold></td>
+                <td rowspan="2" colspan="1">
+                  <bold>IC<sub>50</sub> (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="3">% <bold>Survival in powdered Ginger/ <abbrev xlink:title="Soxhlet" id="ABBRID0E5NBG">SOX</abbrev> different concentrations</bold></td>
+                <td rowspan="2" colspan="1">
+                  <bold>IC<sub>50</sub> (µg/mL)</bold>
+                </td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">
+                  <bold>200 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>100 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>50 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>200 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>100 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>50 (µg/mL)</bold>
+                </td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethanol</td>
+                <td rowspan="1" colspan="1">11.97</td>
+                <td rowspan="1" colspan="1">12.42</td>
+                <td rowspan="1" colspan="1">15.48</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+                <td rowspan="1" colspan="1">11.83</td>
+                <td rowspan="1" colspan="1">14.19</td>
+                <td rowspan="1" colspan="1">13.08</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Methanol</td>
+                <td rowspan="1" colspan="1">11.2</td>
+                <td rowspan="1" colspan="1">11.23</td>
+                <td rowspan="1" colspan="1">12.14</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+                <td rowspan="1" colspan="1">12.56</td>
+                <td rowspan="1" colspan="1">11.06</td>
+                <td rowspan="1" colspan="1">13.01</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Water</td>
+                <td rowspan="1" colspan="1">34.33</td>
+                <td rowspan="1" colspan="1">38.43</td>
+                <td rowspan="1" colspan="1">34.68</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+                <td rowspan="1" colspan="1">45.91</td>
+                <td rowspan="1" colspan="1">51.34</td>
+                <td rowspan="1" colspan="1">64.59</td>
+                <td rowspan="1" colspan="1">124.68</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethyl acetate</td>
+                <td rowspan="1" colspan="1">12.07</td>
+                <td rowspan="1" colspan="1">11.01</td>
+                <td rowspan="1" colspan="1">10.9</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+                <td rowspan="1" colspan="1">17.43</td>
+                <td rowspan="1" colspan="1">22.85</td>
+                <td rowspan="1" colspan="1">21.85</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Chloroform</td>
+                <td rowspan="1" colspan="1">11.51</td>
+                <td rowspan="1" colspan="1">12.24</td>
+                <td rowspan="1" colspan="1">15.58</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+                <td rowspan="1" colspan="1">17.39</td>
+                <td rowspan="1" colspan="1">13.25</td>
+                <td rowspan="1" colspan="1">14.89</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Dichloromethane</td>
+                <td rowspan="1" colspan="1">10.7</td>
+                <td rowspan="1" colspan="1">12.07</td>
+                <td rowspan="1" colspan="1">18</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+                <td rowspan="1" colspan="1">12.52</td>
+                <td rowspan="1" colspan="1">10.82</td>
+                <td rowspan="1" colspan="1">11.93</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1"><italic>n</italic>-hexane</td>
+                <td rowspan="1" colspan="1">8.87</td>
+                <td rowspan="1" colspan="1">18.52</td>
+                <td rowspan="1" colspan="1">20.52</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+                <td rowspan="1" colspan="1">7.10</td>
+                <td rowspan="1" colspan="1">10.37</td>
+                <td rowspan="1" colspan="1">19.25</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+              </tr>
+              <tr>
+                <td rowspan="2" colspan="1">
+                  <bold>Solvent</bold>
+                </td>
+                <td rowspan="1" colspan="3">% <bold>Survival in fresh Ginger/ <abbrev xlink:title="maceration" id="ABBRID0EEWBG">MAC</abbrev> different concentrations</bold></td>
+                <td rowspan="2" colspan="1">
+                  <bold>IC<sub>50</sub> (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="3">% <bold>Survival in fresh Ginger/ <abbrev xlink:title="Soxhlet" id="ABBRID0EXWBG">SOX</abbrev> different concentrations</bold></td>
+                <td rowspan="2" colspan="1">
+                  <bold>IC<sub>50</sub> (µg/mL)</bold>
+                </td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">
+                  <bold>200 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>100 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>50 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>200 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>100 (µg/mL)</bold>
+                </td>
+                <td rowspan="1" colspan="1">
+                  <bold>50 (µg/mL)</bold>
+                </td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethanol</td>
+                <td rowspan="1" colspan="1">42.50</td>
+                <td rowspan="1" colspan="1">70.16</td>
+                <td rowspan="1" colspan="1">77.11</td>
+                <td rowspan="1" colspan="1">172.89</td>
+                <td rowspan="1" colspan="1">62.75</td>
+                <td rowspan="1" colspan="1">72.21</td>
+                <td rowspan="1" colspan="1">67.13</td>
+                <td rowspan="1" colspan="1">&gt; 200</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Methanol</td>
+                <td rowspan="1" colspan="1">59.62</td>
+                <td rowspan="1" colspan="1">78.50</td>
+                <td rowspan="1" colspan="1">76.85</td>
+                <td rowspan="1" colspan="1">&gt; 200</td>
+                <td rowspan="1" colspan="1">52.63</td>
+                <td rowspan="1" colspan="1">55.90</td>
+                <td rowspan="1" colspan="1">65.88</td>
+                <td rowspan="1" colspan="1">&gt; 200</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Water</td>
+                <td rowspan="1" colspan="1">37.46</td>
+                <td rowspan="1" colspan="1">64.52</td>
+                <td rowspan="1" colspan="1">74.46</td>
+                <td rowspan="1" colspan="1">153.66</td>
+                <td rowspan="1" colspan="1">49.46</td>
+                <td rowspan="1" colspan="1">62.75</td>
+                <td rowspan="1" colspan="1">66.75</td>
+                <td rowspan="1" colspan="1">195.94</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Ethyl acetate</td>
+                <td rowspan="1" colspan="1">12.90</td>
+                <td rowspan="1" colspan="1">52.90</td>
+                <td rowspan="1" colspan="1">61.95</td>
+                <td rowspan="1" colspan="1">107.25</td>
+                <td rowspan="1" colspan="1">12.42</td>
+                <td rowspan="1" colspan="1">42.09</td>
+                <td rowspan="1" colspan="1">38.43</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Chloroform</td>
+                <td rowspan="1" colspan="1">10.89</td>
+                <td rowspan="1" colspan="1">58.54</td>
+                <td rowspan="1" colspan="1">57.01</td>
+                <td rowspan="1" colspan="1">117.42</td>
+                <td rowspan="1" colspan="1">24.63</td>
+                <td rowspan="1" colspan="1">68.07</td>
+                <td rowspan="1" colspan="1">78.40</td>
+                <td rowspan="1" colspan="1">141.60</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1">Dichloromethane</td>
+                <td rowspan="1" colspan="1">9.60</td>
+                <td rowspan="1" colspan="1">37.88</td>
+                <td rowspan="1" colspan="1">36.70</td>
+                <td rowspan="1" colspan="1">&lt; 50</td>
+                <td rowspan="1" colspan="1">44.49</td>
+                <td rowspan="1" colspan="1">62.92</td>
+                <td rowspan="1" colspan="1">69.25</td>
+                <td rowspan="1" colspan="1">170.10</td>
+              </tr>
+              <tr>
+                <td rowspan="1" colspan="1"><italic>n</italic>-hexane</td>
+                <td rowspan="1" colspan="1">56.19</td>
+                <td rowspan="1" colspan="1">70.17</td>
+                <td rowspan="1" colspan="1">73.15</td>
+                <td rowspan="1" colspan="1">&gt; 200</td>
+                <td rowspan="1" colspan="1">56.80</td>
+                <td rowspan="1" colspan="1">53.46</td>
+                <td rowspan="1" colspan="1">56.90</td>
+                <td rowspan="1" colspan="1">&gt; 200</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+        <fig id="F9" position="float" orientation="portrait">
+          <object-id content-type="doi">10.3897/pharmacia.70.e103936.figure9</object-id>
+          <object-id content-type="arpha">EC77F886-7608-51CA-819A-F8E83AC2B72A</object-id>
+          <label>Figure 9.</label>
+          <caption>
+            <p><abbrev xlink:title="5-diphenyl tetrazolium bromide" id="ABBRID0EY5BG">MTT</abbrev> cell proliferation assay Antiproliferative.1FM: Ethanol in fresh ginger <abbrev xlink:title="maceration" id="ABBRID0E35BG">MAC</abbrev>,2FM: Methanol in fresh ginger <abbrev xlink:title="maceration" id="ABBRID0EA6BG">MAC</abbrev>, 3FM: Water in fresh ginger <abbrev xlink:title="maceration" id="ABBRID0EE6BG">MAC</abbrev>, 4FM: Ethyl acetate in fresh ginger <abbrev xlink:title="maceration" id="ABBRID0EI6BG">MAC</abbrev>, 5FM: Chloroform in fresh ginger <abbrev xlink:title="maceration" id="ABBRID0EM6BG">MAC</abbrev>, 6FM: Dichloromethane in fresh ginger <abbrev xlink:title="maceration" id="ABBRID0EQ6BG">MAC</abbrev>, 7FM: <italic>n</italic>-hexane in fresh ginger <abbrev xlink:title="maceration" id="ABBRID0EW6BG">MAC</abbrev>. 1PM: Ethanol in powder ginger <abbrev xlink:title="maceration" id="ABBRID0E16BG">MAC</abbrev>, 2PM: Methanol in powder ginger <abbrev xlink:title="maceration" id="ABBRID0E56BG">MAC</abbrev>, 3PM: Water in powder ginger <abbrev xlink:title="maceration" id="ABBRID0EDAAI">MAC</abbrev>, 4PM: Ethyl acetate in powder ginger <abbrev xlink:title="maceration" id="ABBRID0EHAAI">MAC</abbrev>, 5PM: Chloroform in powder ginger <abbrev xlink:title="maceration" id="ABBRID0ELAAI">MAC</abbrev>, 6PM: Dichloromethane in powder ginger <abbrev xlink:title="maceration" id="ABBRID0EPAAI">MAC</abbrev>, 7PM: <italic>n</italic>- hexane in powder ginger <abbrev xlink:title="maceration" id="ABBRID0EVAAI">MAC</abbrev>. 1FS: Ethanol in fresh ginger <abbrev xlink:title="Soxhlet" id="ABBRID0EZAAI">SOX</abbrev>, 2FS: Methanol in fresh ginger <abbrev xlink:title="Soxhlet" id="ABBRID0E4AAI">SOX</abbrev>, 3FS: Water in fresh ginger <abbrev xlink:title="Soxhlet" id="ABBRID0EBBAI">SOX</abbrev>, 4FS: Ethyl acetate in fresh ginger <abbrev xlink:title="Soxhlet" id="ABBRID0EFBAI">SOX</abbrev>, 5FS: Chloroform in fresh ginger <abbrev xlink:title="Soxhlet" id="ABBRID0EJBAI">SOX</abbrev>, 6FS: Dichloromethane in fresh ginger <abbrev xlink:title="Soxhlet" id="ABBRID0ENBAI">SOX</abbrev>, 7FS: <italic>n</italic>- hexane in fresh ginger <abbrev xlink:title="Soxhlet" id="ABBRID0ETBAI">SOX</abbrev>. 1PS: Ethanol in powder ginger <abbrev xlink:title="Soxhlet" id="ABBRID0EXBAI">SOX</abbrev>, 2PS: Methanol in powder ginger <abbrev xlink:title="Soxhlet" id="ABBRID0E2BAI">SOX</abbrev>, 3PS: Water in powder ginger <abbrev xlink:title="Soxhlet" id="ABBRID0E6BAI">SOX</abbrev>, 4PS: Ethyl acetate in powder ginger <abbrev xlink:title="Soxhlet" id="ABBRID0EDCAI">SOX</abbrev>, 5PS: Chloroform in powder ginger <abbrev xlink:title="Soxhlet" id="ABBRID0EHCAI">SOX</abbrev>, 6PS: Dichloromethane in powder ginger <abbrev xlink:title="Soxhlet" id="ABBRID0ELCAI">SOX</abbrev>, 7PS: <italic>n</italic>- hexane in powder ginger <abbrev xlink:title="Soxhlet" id="ABBRID0ERCAI">SOX</abbrev>.</p>
+          </caption>
+          <graphic xlink:href="pharmacia-70-e103936-g009.jpg" position="float" orientation="portrait" xlink:type="simple" id="oo_915156.jpg">
+            <uri content-type="original_file">https://binary.pensoft.net/fig/915156</uri>
+          </graphic>
+        </fig>
+        <p>All 7 powdered ginger extracts extracted by maceration showed high cytotoxicity activity (IC<sub>50</sub>&lt;50 µg/mL) against HT-29 colorectal adenocarcinoma. Similarly, all powdered Ginger extracted by Soxhlet showed high cytotoxicity activity, except those extracted using water, which showed mild cytotoxicity activity (IC<sub>50</sub> 100–200 µg/mL).</p>
+        <p>In contrast, fresh ginger extracted by maceration, using methanol or <italic>n</italic>-hexane showed a lack of cytotoxicity activity. Only fresh extract using dichloromethane showed high activity. While extracts of ethanol, water, ethyl acetate, and chloroform showed mild cytotoxic activity.</p>
+        <p>Furthermore, fresh ginger extracted by Soxhlet using ethanol, methanol, and <italic>n</italic>-hexane solvents showed no cytotoxic activity against HT-29 colorectal adenocarcinoma (IC<sub>50</sub>&gt;200 µg/mL). On the other hand, ethyl acetate extracts of fresh ginger showed strong cytotoxicity activity (IC<sub>50</sub>&lt;50 µg/mL). While fresh extracted by water, chloroform, and dichloromethane showed mild cytotoxic activity.</p>
+        <p>These results are consistent with the literature, where Shailah et al. showed that HT 29 <abbrev xlink:title="colorectal cancer" id="ABBRID0EODAI">CRC</abbrev> cells were more vulnerable to the anticancer activity of dried ginger extract with an IC<sub>50</sub> (455 μg/mL) much less than HCT 116 cells (496 μg/mL). The cytotoxic activity is probably due to the presence of gingerol which is known to inhibit the growth of HCT 116 <abbrev xlink:title="colorectal cancer" id="ABBRID0EUDAI">CRC</abbrev> cells and liver HepG2 cancer cells. Similarly, Al-Tamimi et al. found that ginger exhibited the lowest IC<sub>50</sub> among other studied plants, with 40 μL/mL on mucus-secreting HT-29 and 60 μL/mL on non- mucus-secreting HT-29 cells. In this work, the anticancer efficacy of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus" reg="Zingiber">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species" reg="officinale">officinale</tp:taxon-name-part></tp:taxon-name></italic> extract shows a clinically significant, according to the outcomes at a safe dose that is clinically promising to the patients with minimal side effects.</p>
+      </sec>
+    </sec>
+    <sec sec-type="﻿Conclusions and future recommendations" id="SECID0EFEAI">
+      <title>﻿Conclusions and future recommendations</title>
+      <p>With a run time of less than 14.5 minutes, the HPLC analysis method was able to successfully separate and quantify the five phenolic and flavonoid compounds standards (gallic acid, caffeic acid, rutin, naringin, and quercetin) and their extract. This study showed that the phenolic and flavonoid contents of ginger can vary depending on and different extracts from the ginger plant (fresh or powder). Significant differences between fresh and powdered ginger were found in the HPLC results, as well as in differences based on the method of extraction utilized. Finally, the suggested method/procedure can be used to identify specific phenols quickly and accurately in other plant extracts without the need for additional sample preparation, providing crucial knowledge about these significant chemicals with potential health advantages.</p>
+      <p>Future recommendation is to determine the components of phenolics and flavonoids that might regulate plant growth, more investigation is necessary. Future investigations should focus on this by examining the effects of various polyphenols alone or in combination on particular plant processes. Additionally, the determination of common compounds present in ginger such as gingerols, paradols, and shogaols could be conducted.</p>
+      <p>With a focus on <abbrev xlink:title="colorectal cancer" id="ABBRID0ENEAI">CRC</abbrev>, the current review highlights the cytotoxicity activity of ginger. In this work, we evaluated the anticancer effect against <abbrev xlink:title="colorectal cancer" id="ABBRID0EREAI">CRC</abbrev> lines in different extracts from ginger plants (fresh or powder), and they were effective against HT-29. But crude powder extracts showed greater cytotoxic activity against HT-29 with (IC<sub>50</sub>&lt;50 µg/mL), therefore, it might be considered a promising anticancer agent for use in <abbrev xlink:title="colorectal cancer" id="ABBRID0EXEAI">CRC</abbrev> treatment. Further cytotoxicity studies are needed to determine their effect and to confirm the precise safe dose for patient compliance.</p>
+    </sec>
+  </body>
+  <back>
+    <ref-list>
+      <title>﻿References</title>
+      <ref id="B1">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Abdel-Rasol</surname><given-names>MA</given-names></name><name name-style="western"><surname>El-Beih</surname><given-names>NM</given-names></name><name name-style="western"><surname>Yahya</surname><given-names>SS</given-names></name><name name-style="western"><surname>El-Sayed</surname><given-names>WM</given-names></name></person-group> (<year>2022</year>) <article-title>The antitumor activity of ginger against colorectal cancer induced by dimethylhydrazine in rats.</article-title><source>Anti-Cancer Agents in Medicinal Chemistry</source><volume>22</volume>(<issue>8</issue>): <fpage>1601</fpage>–<lpage>1610</lpage>. <ext-link xlink:href="10.2174/1871520621666210903112813" ext-link-type="doi" xlink:type="simple">https://doi.org/10.2174/1871520621666210903112813</ext-link></mixed-citation>
+      </ref>
+      <ref id="B2">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Abubakar</surname><given-names>AR</given-names></name><name name-style="western"><surname>Haque</surname><given-names>M</given-names></name></person-group> (<year>2020</year>) <article-title>Preparation of medicinal plants: Basic extraction and fractionation procedures for experimental purposes.</article-title><source>Journal of Pharmacy and Bioallied Sciences</source><volume>12</volume>(<issue>1</issue>): <fpage>1</fpage>. <ext-link xlink:href="10.4103/jpbs.JPBS_175_19" ext-link-type="doi" xlink:type="simple">https://doi.org/10.4103/jpbs.JPBS_175_19</ext-link></mixed-citation>
+      </ref>
+      <ref id="B3">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Al-Tamimi</surname><given-names>M</given-names></name><name name-style="western"><surname>Rastall</surname><given-names>B</given-names></name><name name-style="western"><surname>Abu-Reidah</surname><given-names>IM</given-names></name></person-group> (<year>2016</year>) <article-title>Chemical composition, cytotoxic, apoptotic and antioxidant activities of main commercial essential oils in Palestine: a comparative study.</article-title><source>Medicines</source><volume>3</volume>(<issue>4</issue>): <fpage>27</fpage>. <ext-link xlink:href="10.3390/medicines3040027" ext-link-type="doi" xlink:type="simple">https://doi.org/10.3390/medicines3040027</ext-link></mixed-citation>
+      </ref>
+      <ref id="B4">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Amiri</surname><given-names>ZN</given-names></name><name name-style="western"><surname>Najafpour</surname><given-names>GD</given-names></name><name name-style="western"><surname>Mohammadi</surname><given-names>M</given-names></name><name name-style="western"><surname>Moghadamnia</surname><given-names>AA</given-names></name></person-group> (<year>2018</year>) <article-title>Subcritical water extraction of bioactive compounds from ginger (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">officinale</tp:taxon-name-part></tp:taxon-name></italic> Roscoe).</article-title><source>International Journal of Engineering</source><volume>31</volume>(<issue>12</issue>): <fpage>1991</fpage>–<lpage>2000</lpage>. <ext-link xlink:href="https://www.ije.ir/article_82257_36ee5f4db8e4138b9b5f4365e016c6ce.pdf" ext-link-type="uri" xlink:type="simple">https://www.ije.ir/article_82257_36ee5f4db8e4138b9b5f4365e016c6ce.pdf</ext-link></mixed-citation>
+      </ref>
+      <ref id="B5">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Arawande</surname><given-names>JO</given-names></name><name name-style="western"><surname>Akinnusotu</surname><given-names>A</given-names></name><name name-style="western"><surname>Alademeyin</surname><given-names>JO</given-names></name></person-group> (<year>2018</year>) <article-title>Extractive value and phytochemical screening of ginger (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">officinale</tp:taxon-name-part></tp:taxon-name></italic>) and turmeric (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Curcuma</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">longa</tp:taxon-name-part></tp:taxon-name></italic>) using different solvents.</article-title><source>International Journal of Traditional and Natural Medicines</source><volume>8</volume>(<issue>1</issue>): <fpage>13</fpage>–<lpage>22</lpage>. <ext-link xlink:href="https://oer.unimed.edu.ng/JOURNALS/5/3/Dr-Arawande-Extractive-Value-and-Phytochemical-Screening-of-Ginger-zingiber-officinale-and-Turmeric-OER1419599.pdf" ext-link-type="uri" xlink:type="simple">https://oer.unimed.edu.ng/JOURNALS/5/3/Dr-Arawande-Extractive-Value-and-Phytochemical-Screening-of-Ginger-zingiber-officinale-and-Turmeric-OER1419599.pdf</ext-link></mixed-citation>
+      </ref>
+      <ref id="B6">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Eberle</surname><given-names>L</given-names></name><name name-style="western"><surname>Kobernik</surname><given-names>A</given-names></name><name name-style="western"><surname>Aleksandrova</surname><given-names>A</given-names></name><name name-style="western"><surname>Kravchenko</surname><given-names>I</given-names></name></person-group> (<year>2018</year>) <article-title>Optimization of extraction methods for total polyphenolic compounds obtained from rhizomes of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">officinale</tp:taxon-name-part></tp:taxon-name></italic>.</article-title><source>Trends in Phytochemical Research</source><volume>2</volume>(<issue>1</issue>): <fpage>37</fpage>–<lpage>42</lpage>. <ext-link xlink:href="https://tpr.shahrood.iau.ir/article_539202_770c40b973a0ecc6e3f8f6383452fa19.pdf" ext-link-type="uri" xlink:type="simple">https://tpr.shahrood.iau.ir/article_539202_770c40b973a0ecc6e3f8f6383452fa19.pdf</ext-link></mixed-citation>
+      </ref>
+      <ref id="B7">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Espíndola</surname><given-names>KMM</given-names></name><name name-style="western"><surname>Ferreira</surname><given-names>RG</given-names></name><name name-style="western"><surname>Narvaez</surname><given-names>LEM</given-names></name><name name-style="western"><surname>Silva Rosario</surname><given-names>ACR</given-names></name><name name-style="western"><surname>Da Silva</surname><given-names>AHM</given-names></name><name name-style="western"><surname>Silva</surname><given-names>AGB</given-names></name><name name-style="western"><surname>Vieira</surname><given-names>APO</given-names></name><name name-style="western"><surname>Monteiro</surname><given-names>MC</given-names></name></person-group> (<year>2019</year>) Chemical and pharmacological aspects of caffeic acid and its activity in hepatocarcinoma. Frontiers in Oncology 9: 541. <ext-link xlink:href="10.3389/fonc.2019.00541" ext-link-type="doi" xlink:type="simple">https://doi.org/10.3389/fonc.2019.00541</ext-link></mixed-citation>
+      </ref>
+      <ref id="B8">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Ezez</surname><given-names>D</given-names></name><name name-style="western"><surname>Tefera</surname><given-names>M</given-names></name></person-group> (<year>2021</year>) Effects of solvents on total phenolic content and antioxidant activity of ginger extracts. Journal of Chemistry 2021: 6635199. <ext-link xlink:href="10.1155/2021/6635199" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1155/2021/6635199</ext-link></mixed-citation>
+      </ref>
+      <ref id="B9">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Fernández</surname><given-names>J</given-names></name><name name-style="western"><surname>Silván</surname><given-names>B</given-names></name><name name-style="western"><surname>Entrialgo-Cadierno</surname><given-names>R</given-names></name><name name-style="western"><surname>Villar</surname><given-names>CJ</given-names></name><name name-style="western"><surname>Capasso</surname><given-names>R</given-names></name><name name-style="western"><surname>Uranga</surname><given-names>JA</given-names></name><name name-style="western"><surname>Lombo</surname><given-names>F</given-names></name><name name-style="western"><surname>Abalo</surname><given-names>R</given-names></name></person-group> (<year>2021</year>) Antiproliferative and palliative activity of flavonoids in colorectal cancer. Biomedicne and Pharmacotherapy 143: 112241. <ext-link xlink:href="10.1016/j.biopha.2021.112241" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1016/j.biopha.2021.112241</ext-link></mixed-citation>
+      </ref>
+      <ref id="B10">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Ghasemzadeh</surname><given-names>A</given-names></name><name name-style="western"><surname>Jaafar</surname><given-names>HZ</given-names></name><name name-style="western"><surname>Rahmat</surname><given-names>A</given-names></name></person-group> (<year>2010</year>) <article-title>Antioxidant activities, total phenolics and flavonoids content in two varieties of Malaysia young ginger (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">officinale</tp:taxon-name-part></tp:taxon-name></italic> Roscoe).</article-title><source>Molecules</source><volume>15</volume>(<issue>6</issue>): <fpage>4324</fpage>–<lpage>4333</lpage>. <ext-link xlink:href="10.3390/molecules15064324" ext-link-type="doi" xlink:type="simple">https://doi.org/10.3390/molecules15064324</ext-link></mixed-citation>
+      </ref>
+      <ref id="B11">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Lotfi</surname><given-names>N</given-names></name><name name-style="western"><surname>Yousefi</surname><given-names>Z</given-names></name><name name-style="western"><surname>Golabi</surname><given-names>M</given-names></name><name name-style="western"><surname>Khalilian</surname><given-names>P</given-names></name><name name-style="western"><surname>Ghezelbash</surname><given-names>B</given-names></name><name name-style="western"><surname>Montazeri</surname><given-names>M</given-names></name><name name-style="western"><surname>Shams</surname><given-names>MH</given-names></name><name name-style="western"><surname>Baghbadorani</surname><given-names>PZ</given-names></name><name name-style="western"><surname>Eskandari</surname><given-names>N</given-names></name></person-group> (<year>2023</year>) The potential anti-cancer effects of quercetin on blood, prostate and lung cancers: An update. Front in Immunology 14: 1077531. <ext-link xlink:href="10.3389/fimmu.2023.1077531" ext-link-type="doi" xlink:type="simple">https://doi.org/10.3389/fimmu.2023.1077531</ext-link></mixed-citation>
+      </ref>
+      <ref id="B12">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Mao</surname><given-names>QQ</given-names></name><name name-style="western"><surname>Xu</surname><given-names>XY</given-names></name><name name-style="western"><surname>Cao</surname><given-names>SY</given-names></name><name name-style="western"><surname>Gan</surname><given-names>RY</given-names></name><name name-style="western"><surname>Corke</surname><given-names>H</given-names></name><name name-style="western"><surname>Beta</surname><given-names>T</given-names></name><name name-style="western"><surname>Li</surname><given-names>HB</given-names></name></person-group> (<year>2019</year>) <article-title>Bioactive compounds and bioactivities of ginger (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">officinale</tp:taxon-name-part></tp:taxon-name></italic> Roscoe).</article-title><source>Foods</source><volume>8</volume>(<issue>6</issue>): <fpage>185</fpage>. <ext-link xlink:href="10.3390/foods8060185" ext-link-type="doi" xlink:type="simple">https://doi.org/10.3390/foods8060185</ext-link></mixed-citation>
+      </ref>
+      <ref id="B13">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Mahomoodally</surname><given-names>MF</given-names></name><name name-style="western"><surname>Aumeeruddy</surname><given-names>MZ</given-names></name><name name-style="western"><surname>Rengasamy</surname><given-names>KR</given-names></name><name name-style="western"><surname>Roshan</surname><given-names>S</given-names></name><name name-style="western"><surname>Hammad</surname><given-names>S</given-names></name><name name-style="western"><surname>Pandohee</surname><given-names>J</given-names></name><name name-style="western"><surname>Zengin</surname><given-names>G</given-names></name></person-group> (<year>2021</year>) <article-title>Ginger and its active compounds in cancer therapy: From folk uses to nano-therapeutic applications.</article-title><source>Seminars in Cancer Biology</source><volume>69</volume>: <fpage>140</fpage>–<lpage>149</lpage>. <ext-link xlink:href="10.1016/j.semcancer.2019.08.009" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1016/j.semcancer.2019.08.009</ext-link></mixed-citation>
+      </ref>
+      <ref id="B14">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Majors</surname><given-names>RE</given-names></name></person-group> (<year>2013</year>) <source>Sample Preparation Fundamentals for Chromatography, 1<sup>st</sup> edn.</source><publisher-name>Agilent Technologies</publisher-name>, <publisher-loc>Inc, Canada</publisher-loc>, <size units="page">364 pp</size>.</mixed-citation>
+      </ref>
+      <ref id="B15">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Maulana</surname><given-names>TI</given-names></name><name name-style="western"><surname>Falah</surname><given-names>S</given-names></name><name name-style="western"><surname>Andrianto</surname><given-names>D</given-names></name></person-group> (<year>2019</year>) <article-title>Total phenolic content, total flavonoid content, and antioxidant activity of water and ethanol extract from Surian (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Toona</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">sinensis</tp:taxon-name-part></tp:taxon-name></italic>) leaves.</article-title><source>IOP Conference Series: Earth and Environmental Science</source><volume>299</volume>(<issue>1</issue>): <fpage>012021</fpage>. <ext-link xlink:href="10.1088/1755-1315/299/1/012021" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1088/1755-1315/299/1/012021</ext-link></mixed-citation>
+      </ref>
+      <ref id="B16">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Mradu</surname><given-names>G</given-names></name><name name-style="western"><surname>Saumyakanti</surname><given-names>S</given-names></name><name name-style="western"><surname>Sohini</surname><given-names>M</given-names></name><name name-style="western"><surname>Arup</surname><given-names>M</given-names></name></person-group> (<year>2012</year>) <article-title>HPLC profiles of standard phenolic compounds present in medicinal plants.</article-title><source>International Journal of Pharmacognosy and Phytochemistry Research</source><volume>4</volume>(<issue>3</issue>): <fpage>162</fpage>–<lpage>167</lpage>. <ext-link xlink:href="http://impactfactor.org/PDF/IJPPR/4/IJPPR,Vol4,Issue3,Article19.pdf" ext-link-type="uri" xlink:type="simple">http://impactfactor.org/PDF/IJPPR/4/IJPPR,Vol4,Issue3,Article19.pdf</ext-link></mixed-citation>
+      </ref>
+      <ref id="B17">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Munda</surname><given-names>S</given-names></name><name name-style="western"><surname>Dutta</surname><given-names>S</given-names></name><name name-style="western"><surname>Haldar</surname><given-names>S</given-names></name><name name-style="western"><surname>Lal</surname><given-names>M</given-names></name></person-group> (<year>2018</year>) <article-title>Chemical analysis and therapeutic uses of ginger (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">officinale</tp:taxon-name-part></tp:taxon-name></italic> Rosc.) essential oil: a review.</article-title><source>Journal of Essential Oil-Bearing Plants</source><volume>21</volume>(<issue>4</issue>): <fpage>994</fpage>–<lpage>1002</lpage>. <ext-link xlink:href="10.1080/0972060X.2018.1524794" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1080/0972060X.2018.1524794</ext-link></mixed-citation>
+      </ref>
+      <ref id="B18">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Pawar</surname><given-names>NV</given-names></name><name name-style="western"><surname>Pai</surname><given-names>SR</given-names></name><name name-style="western"><surname>Nimbalkar</surname><given-names>MS</given-names></name><name name-style="western"><surname>Dixit</surname><given-names>GB</given-names></name></person-group> (<year>2011</year>) <article-title>RP-HPLC analysis of phenolic antioxidant compound 6-gingerol from different ginger cultivars.</article-title><source>Food Chemistry</source><volume>126</volume>(<issue>3</issue>): <fpage>1330</fpage>–<lpage>1336</lpage>. <ext-link xlink:href="10.1016/j.foodchem.2010.11.090" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1016/j.foodchem.2010.11.090</ext-link></mixed-citation>
+      </ref>
+      <ref id="B19">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Saima</surname><given-names>N</given-names></name><name name-style="western"><surname>Bushra</surname><given-names>S</given-names></name><name name-style="western"><surname>Muhammad</surname><given-names>S</given-names></name></person-group> (<year>2013</year>) <article-title>Alteration in antioxidant and antimicrobial attributes of leaves of <italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Zizyphus</tp:taxon-name-part></tp:taxon-name></italic> species in response to maturation.</article-title><source>Journal of Medicinal Plants Research</source><volume>7</volume>(<issue>2</issue>): <fpage>61</fpage>–<lpage>70</lpage>.</mixed-citation>
+      </ref>
+      <ref id="B20">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Saha</surname><given-names>C</given-names></name><name name-style="western"><surname>Kaushik</surname><given-names>A</given-names></name><name name-style="western"><surname>Das</surname><given-names>A</given-names></name><name name-style="western"><surname>Pal</surname><given-names>S</given-names></name><name name-style="western"><surname>Majumder</surname><given-names>D</given-names></name></person-group> (<year>2016</year>) Anthracycline drugs on modified surface of quercetin-loaded polymer nanoparticles: A dual drug delivery model for cancer treatment. PLoS ONE 11(5): e0155710. <ext-link xlink:href="10.1371/journal.pone.0155710" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1371/journal.pone.0155710</ext-link></mixed-citation>
+      </ref>
+      <ref id="B21">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Shao</surname><given-names>X</given-names></name><name name-style="western"><surname>Lv</surname><given-names>L</given-names></name><name name-style="western"><surname>Parks</surname><given-names>T</given-names></name><name name-style="western"><surname>Wu</surname><given-names>H</given-names></name><name name-style="western"><surname>Ho</surname><given-names>CT</given-names></name><name name-style="western"><surname>Sang</surname><given-names>S</given-names></name></person-group> (<year>2010</year>) <article-title>Quantitative analysis of ginger components in commercial products using liquid chromatography with electrochemical array detection.</article-title><source>Journal of Agricultural and Food Chemistry</source><volume>58</volume>(<issue>24</issue>): <fpage>12608</fpage>–<lpage>12614</lpage>. <ext-link xlink:href="10.1021/jf1029256" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1021/jf1029256</ext-link></mixed-citation>
+      </ref>
+      <ref id="B22">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Shailah</surname><given-names>A</given-names></name><name name-style="western"><surname>Siti</surname><given-names>AZA</given-names></name><name name-style="western"><surname>Noor</surname><given-names>AM</given-names></name><name name-style="western"><surname>Suzana</surname><given-names>M</given-names></name><name name-style="western"><surname>Wan</surname><given-names>ZWN</given-names></name><name name-style="western"><surname>Yasmin</surname><given-names>AMY</given-names></name></person-group> (<year>2010</year>) <article-title>Ginger extract (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Zingiber</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">officinale</tp:taxon-name-part></tp:taxon-name></italic>) triggers apoptosis and G0/G1 cells arrest in HCT 116 and HT 29 colon cancer cell lines.</article-title><source>African Journal of Biochemistry Research</source><volume>4</volume>(<issue>5</issue>): <fpage>134</fpage>–<lpage>142</lpage>.</mixed-citation>
+      </ref>
+      <ref id="B23">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Sohi</surname><given-names>KK</given-names></name><name name-style="western"><surname>Mittal</surname><given-names>N</given-names></name><name name-style="western"><surname>Hundal</surname><given-names>MK</given-names></name><name name-style="western"><surname>Khanduja</surname><given-names>KL</given-names></name></person-group> (<year>2003</year>) <article-title>Gallic acid, an antioxidant, exhibits antiapoptotic potential in normal human lymphocytes: A Bcl-2 independent mechanism.</article-title><source>Journal of Nutritional Science and Vitaminology</source><volume>49</volume>(<issue>4</issue>): <fpage>221</fpage>–<lpage>227</lpage>. <ext-link xlink:href="10.3177/jnsv.49.221" ext-link-type="doi" xlink:type="simple">https://doi.org/10.3177/jnsv.49.221</ext-link></mixed-citation>
+      </ref>
+      <ref id="B24">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Tanweer</surname><given-names>S</given-names></name><name name-style="western"><surname>Mehmood</surname><given-names>T</given-names></name><name name-style="western"><surname>Zainab</surname><given-names>S</given-names></name><name name-style="western"><surname>Ahmad</surname><given-names>Z</given-names></name><name name-style="western"><surname>Shehzad</surname><given-names>A</given-names></name></person-group> (<year>2020</year>) <article-title>Comparison and HPLC quantification of antioxidant profiling of ginger rhizome, leaves and flower extracts.</article-title><source>Clinical Phytoscience</source><volume>6</volume>(<issue>1</issue>): <fpage>1</fpage>–<lpage>12</lpage>. <ext-link xlink:href="10.1186/s40816-020-00158-z" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1186/s40816-020-00158-z</ext-link></mixed-citation>
+      </ref>
+      <ref id="B25">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Wolfe</surname><given-names>K</given-names></name><name name-style="western"><surname>Wu</surname><given-names>X</given-names></name><name name-style="western"><surname>Liu</surname><given-names>RH</given-names></name></person-group> (<year>2003</year>) <article-title>Antioxidant activity of apple peels.</article-title><source>Journal of Agricultural Food Chemistry</source><volume>51</volume>(<issue>3</issue>): <fpage>609</fpage>–<lpage>614</lpage>. <ext-link xlink:href="10.1021/jf020782a" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1021/jf020782a</ext-link></mixed-citation>
+      </ref>
+      <ref id="B26">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Xue</surname><given-names>X</given-names></name><name name-style="western"><surname>Zhao</surname><given-names>A</given-names></name><name name-style="western"><surname>Wang</surname><given-names>Y</given-names></name><name name-style="western"><surname>Ren</surname><given-names>H</given-names></name><name name-style="western"><surname>Du</surname><given-names>J</given-names></name><name name-style="western"><surname>Li</surname><given-names>D</given-names></name><name name-style="western"><surname>Li</surname><given-names>Y</given-names></name></person-group> (<year>2021</year>) Composition and content of phenolic acids and flavonoids among the different varieties, development stages, and tissues of Chinese Jujube (<italic><tp:taxon-name><tp:taxon-name-part taxon-name-part-type="genus">Ziziphus</tp:taxon-name-part> <tp:taxon-name-part taxon-name-part-type="species">jujuba</tp:taxon-name-part></tp:taxon-name></italic> Mill.). PLoS ONE 16(10): e0254058. <ext-link xlink:href="10.1371/journal.pone.0254058" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1371/journal.pone.0254058</ext-link></mixed-citation>
+      </ref>
+      <ref id="B27">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Yang</surname><given-names>K</given-names></name><name name-style="western"><surname>Zhang</surname><given-names>L</given-names></name><name name-style="western"><surname>Liao</surname><given-names>P</given-names></name><name name-style="western"><surname>Xiao</surname><given-names>Z</given-names></name><name name-style="western"><surname>Zhang</surname><given-names>F</given-names></name><name name-style="western"><surname>Sindaye</surname><given-names>D</given-names></name><name name-style="western"><surname>Xin</surname><given-names>Z</given-names></name><name name-style="western"><surname>Tan</surname><given-names>C</given-names></name><name name-style="western"><surname>Deng</surname><given-names>J</given-names></name><name name-style="western"><surname>Yin</surname><given-names>Y</given-names></name><name name-style="western"><surname>Deng</surname><given-names>B</given-names></name></person-group> (<year>2020</year>) Impact of gallic acid on gut health: Focus on the gut microbiome, immune response, and mechanisms of action. Fronties in Immunology 11: 580208. <ext-link xlink:href="10.3389/fimmu.2020.580208" ext-link-type="doi" xlink:type="simple">https://doi.org/10.3389/fimmu.2020.580208</ext-link></mixed-citation>
+      </ref>
+      <ref id="B28">
+        <mixed-citation xlink:type="simple"><person-group><name name-style="western"><surname>Zhang</surname><given-names>QW</given-names></name><name name-style="western"><surname>Lin</surname><given-names>LG</given-names></name><name name-style="western"><surname>Ye</surname><given-names>WC</given-names></name></person-group> (<year>2018</year>) <article-title>Techniques for extraction and isolation of natural products: A comprehensive review.</article-title><source>Chinese Medical Journal</source><volume>13</volume>(<issue>1</issue>): <fpage>1</fpage>–<lpage>26</lpage>. <ext-link xlink:href="10.1186/s13020-018-0177-x" ext-link-type="doi" xlink:type="simple">https://doi.org/10.1186/s13020-018-0177-x</ext-link></mixed-citation>
+      </ref>
+    </ref-list>
+  </back>
+</article>

@@ -1,0 +1,69 @@
+2025-10-16 23:22:31,391 - __main__ - INFO - Starting Selenium-based scraping of Malaysian academic sources
+2025-10-16 23:22:31,395 - __main__ - INFO - Starting comprehensive scraping of Malaysian academic sources
+2025-10-16 23:22:31,395 - WDM - INFO - ====== WebDriver manager ======
+2025-10-16 23:22:32,091 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-16 23:22:33,566 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-16 23:22:33,800 - WDM - INFO - There is no [win64] chromedriver "141.0.7390.78" for browser google-chrome "141.0.7390" in cache
+2025-10-16 23:22:33,801 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-16 23:22:35,460 - WDM - INFO - WebDriver version 141.0.7390.78 selected
+2025-10-16 23:22:35,465 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/141.0.7390.78/win32/chromedriver-win32.zip
+2025-10-16 23:22:35,465 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/141.0.7390.78/win32/chromedriver-win32.zip
+2025-10-16 23:22:35,681 - WDM - INFO - Driver downloading response is 200
+2025-10-16 23:22:35,852 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-16 23:22:36,911 - WDM - INFO - Driver has been saved in cache [C:\Users\MYPC\.wdm\drivers\chromedriver\win64\141.0.7390.78]
+2025-10-16 23:22:38,311 - __main__ - INFO - Chrome WebDriver initialized successfully
+2025-10-16 23:22:38,311 - __main__ - INFO - Scraping MARDI website for Bentong ginger research
+2025-10-16 23:22:38,311 - __main__ - INFO - Searching MARDI for: Bentong ginger
+2025-10-16 23:23:39,821 - __main__ - WARNING - No results found for MARDI query: Bentong ginger
+2025-10-16 23:23:39,822 - __main__ - INFO - Searching MARDI for: halia Bentong
+2025-10-16 23:23:53,793 - __main__ - WARNING - No results found for MARDI query: halia Bentong
+2025-10-16 23:23:53,793 - __main__ - INFO - Searching MARDI for: Zingiber officinale
+2025-10-16 23:24:07,771 - __main__ - WARNING - No results found for MARDI query: Zingiber officinale
+2025-10-16 23:24:07,772 - __main__ - INFO - Searching MARDI for: gamma irradiation ginger
+2025-10-16 23:24:21,665 - __main__ - WARNING - No results found for MARDI query: gamma irradiation ginger
+2025-10-16 23:24:21,665 - __main__ - INFO - Scraping MyJurnal for Bentong ginger research
+2025-10-16 23:24:21,665 - __main__ - INFO - Searching MyJurnal for: Bentong ginger
+2025-10-16 23:25:04,845 - __main__ - ERROR - Error scraping MyJurnal: Message: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=141.0.7390.77)
+Stacktrace:
+	GetHandleVerifier [0x0x66fe83+66515]
+	GetHandleVerifier [0x0x66fec4+66580]
+	(No symbol) [0x0x45dc48]
+	(No symbol) [0x0x45b147]
+	(No symbol) [0x0x44e422]
+	(No symbol) [0x0x44fe1e]
+	(No symbol) [0x0x44e930]
+	(No symbol) [0x0x44e1e4]
+	(No symbol) [0x0x44deef]
+	(No symbol) [0x0x44be60]
+	(No symbol) [0x0x44c7fb]
+	(No symbol) [0x0x4617ce]
+	(No symbol) [0x0x4ed7f7]
+	(No symbol) [0x0x4cb1cc]
+	(No symbol) [0x0x4ecba7]
+	(No symbol) [0x0x4cafc6]
+	(No symbol) [0x0x49c2ca]
+	(No symbol) [0x0x49d154]
+	GetHandleVerifier [0x0x8c73b3+2521347]
+	GetHandleVerifier [0x0x8c2333+2500739]
+	GetHandleVerifier [0x0x697cd4+229924]
+	GetHandleVerifier [0x0x688238+165768]
+	GetHandleVerifier [0x0x68eced+193085]
+	GetHandleVerifier [0x0x678198+100072]
+	GetHandleVerifier [0x0x678330+100480]
+	GetHandleVerifier [0x0x6625ea+11066]
+	BaseThreadInitThunk [0x0x753a5d49+25]
+	RtlInitializeExceptionChain [0x0x76eed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x76eed661+561]
+
+2025-10-16 23:25:04,845 - __main__ - INFO - Scraping Malaysian university repositories
+2025-10-16 23:25:04,845 - __main__ - INFO - Scraping UPM repository
+2025-10-16 23:25:18,756 - __main__ - WARNING - No results found for UPM
+2025-10-16 23:25:18,756 - __main__ - INFO - Scraping UKM repository
+2025-10-16 23:25:31,952 - __main__ - WARNING - No results found for UKM
+2025-10-16 23:25:31,952 - __main__ - INFO - Scraping USM repository
+2025-10-16 23:25:45,569 - __main__ - WARNING - No results found for USM
+2025-10-16 23:25:45,570 - __main__ - INFO - Saved 0 scraped documents to sources\html_pages\scraped_documents.json
+2025-10-16 23:25:45,570 - __main__ - INFO - Scraping completed: 0 total documents found
+2025-10-16 23:25:47,716 - __main__ - INFO - WebDriver closed
+2025-10-16 23:25:47,716 - __main__ - INFO - Selenium scraping completed
