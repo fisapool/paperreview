@@ -39,6 +39,7 @@ paperreview/
 │   ├── 07_fine_tune_llama2.py # LLaMA 2 QLoRA fine-tuning
 │   ├── 08_selenium_scraper.py # Selenium web scraping for Malaysian sources
 │   ├── 09_selenium_downloader.py # Selenium-based PDF downloader
+│   ├── 10_enhanced_research_tools.py # Researchably, Scholarcy, Sorcero integration
 │   └── utils/
 │       ├── metadata_schema.py
 │       └── quality_scorer.py
@@ -74,6 +75,11 @@ paperreview/
    ```bash
    export HUGGINGFACE_TOKEN="your-huggingface-token"  # For LLaMA 2 access
    export WANDB_API_KEY="your-wandb-key"  # Optional for experiment tracking
+   
+   # Enhanced research tools (optional)
+   export RESEARCHABLY_API_KEY="your-researchably-key"
+   export SCHOLARCY_API_KEY="your-scholarcy-key"
+   export SORCERO_API_KEY="your-sorcero-key"
    ```
 
 ## Usage
@@ -106,6 +112,9 @@ python scripts/08_selenium_scraper.py
 
 # 8. Selenium-based PDF downloader (for complex sources)
 python scripts/09_selenium_downloader.py
+
+# 9. Enhanced research tools (Researchably, Scholarcy, Sorcero)
+python scripts/10_enhanced_research_tools.py
 ```
 
 ### Individual Scripts
@@ -181,6 +190,15 @@ python scripts/09_selenium_downloader.py
 ```
 
 **Output**: PDFs in `sources/raw_pdfs/` with Selenium-based extraction
+
+#### 9. Enhanced Research Tools (`10_enhanced_research_tools.py`)
+Integrates Researchably, Scholarcy, and Sorcero for advanced paper analysis and quality scoring.
+
+```bash
+python scripts/10_enhanced_research_tools.py
+```
+
+**Output**: Enhanced corpus with AI-powered analysis in `sources/enhanced_analysis/`
 
 ## Configuration
 

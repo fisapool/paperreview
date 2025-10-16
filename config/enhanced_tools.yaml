@@ -1,0 +1,99 @@
+# Enhanced Research Tools Configuration
+# Integration with Researchably, Scholarcy, and Sorcero
+
+# API Configuration
+api_keys:
+  researchably: "${RESEARCHABLY_API_KEY}"
+  scholarcy: "${SCHOLARCY_API_KEY}"
+  sorcero: "${SORCERO_API_KEY}"
+
+# Researchably Configuration
+researchably:
+  base_url: "https://api.researchably.com/v1"
+  rate_limit: 100  # requests per minute
+  search_fields:
+    - "title"
+    - "authors"
+    - "abstract"
+    - "doi"
+    - "url"
+    - "year"
+    - "journal"
+  max_results_per_query: 50
+
+# Scholarcy Configuration
+scholarcy:
+  base_url: "https://api.scholarcy.com/v1"
+  rate_limit: 60  # requests per minute
+  analysis_options:
+    extract_key_points: true
+    generate_summary: true
+    identify_methods: true
+    extract_entities: true
+    confidence_threshold: 0.7
+  max_text_length: 50000  # characters
+
+# Sorcero Configuration
+sorcero:
+  base_url: "https://api.sorcero.com/v1"
+  rate_limit: 30  # requests per minute
+  analysis_types:
+    - "scientific_entities"
+    - "methodology_extraction"
+    - "result_extraction"
+    - "citation_analysis"
+    - "domain_classification"
+  confidence_threshold: 0.6
+
+# Enhanced Quality Scoring
+enhanced_scoring:
+  weights:
+    base_quality: 0.3
+    scholarcy_confidence: 0.3
+    sorcero_relevance: 0.2
+    key_points_quality: 0.1
+    entities_quality: 0.1
+  
+  thresholds:
+    high_quality: 0.8
+    medium_quality: 0.6
+    low_quality: 0.4
+
+# Processing Configuration
+processing:
+  batch_size: 10
+  rate_limit_delay: 1.0  # seconds between requests
+  max_retries: 3
+  timeout: 60  # seconds
+  
+  # Chunk processing
+  process_chunks: true
+  min_chunk_length: 100  # characters
+  max_chunks_per_document: 50
+
+# Output Configuration
+output:
+  enhanced_corpus_file: "sources/enhanced_analysis/enhanced_corpus.jsonl"
+  analysis_summary_file: "sources/enhanced_analysis/analysis_summary.json"
+  quality_report_file: "sources/enhanced_analysis/quality_report.json"
+
+# Bentong Ginger Specific Configuration
+bentong_ginger:
+  keywords:
+    primary:
+      - "Bentong ginger"
+      - "Zingiber officinale Bentong"
+      - "gamma irradiation ginger"
+      - "mutation breeding ginger"
+    
+    secondary:
+      - "bioactive compounds ginger"
+      - "agronomic performance ginger"
+      - "Malaysian ginger research"
+      - "MARDI ginger"
+  
+  quality_indicators:
+    experimental_data: ["methodology", "results", "statistical_analysis"]
+    malaysian_focus: ["Malaysia", "MARDI", "UPM", "UKM", "USM"]
+    bentong_specific: ["Bentong", "Zingiber officinale"]
+    scientific_rigor: ["peer_reviewed", "journal_article", "high_impact"]

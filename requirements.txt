@@ -42,6 +42,10 @@ requests-oauthlib>=1.3.0
 selenium>=4.15.0
 webdriver-manager>=4.0.0
 
+# Enhanced research tools
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
 # Development and testing
 pytest>=7.4.0
 jupyter>=1.0.0
